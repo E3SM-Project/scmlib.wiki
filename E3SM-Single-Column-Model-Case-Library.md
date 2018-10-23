@@ -1,11 +1,28 @@
 # Directory
 
-**Cases:** 
+**Verified Cases:** 
 
 [ARM95 - Deep Cumulus Convection ](#arm95)
+
 [ARM97 - Deep Cumulus Convection ](#arm97)
 
 [DYCOMS RF02 - Drizzling Subtropical Stratocumulus](#dycoms-rf02---drizzling-subtropical-stratocumulus)
+
+[GATE - Tropical Atlantic Deep Convection ](#gate)
+
+[MPACE-B Mixed-Phase Stratocumulus ](#mpaceb)
+
+[RICO - Trade-Wind Cumulus ](#rico )
+
+[TWP-ICE Tropical Pacific Warm Pool Deep Convection ](#twp)
+
+[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection ](#toga )
+
+[BOMEX - Trade Wind Cumulus ](#bomex)
+
+[DYCOMS RF01 - Nonprecipitating Marine Stratocumulus ](#RF01)
+
+[ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#armgcss)
 
 # Background 
 
