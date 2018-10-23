@@ -8,7 +8,7 @@
 
 [DYCOMS RF02 - Drizzling Subtropical Stratocumulus](#dycoms-rf02---drizzling-subtropical-stratocumulus)
 
-[GATE - Tropical Atlantic Deep Convection ](#gate)
+[GATE - Tropical Atlantic Deep Convection ](#gate---tropical-atlantic-deep-convection)
 
 [MPACE-B Mixed-Phase Stratocumulus ](#mpaceb)
 
