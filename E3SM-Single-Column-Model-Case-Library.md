@@ -2,9 +2,9 @@
 
 **Verified Cases:** 
 
-[ARM95 - Deep Cumulus Convection ](#arm95)
+[ARM95 - Deep Cumulus Convection ](#arm95---deep-cumulus-convection)
 
-[ARM97 - Deep Cumulus Convection ](#arm97)
+[ARM97 - Deep Cumulus Convection ](#arm97---deep-cumulus-convection)
 
 [DYCOMS RF02 - Drizzling Subtropical Stratocumulus](#dycoms-rf02---drizzling-subtropical-stratocumulus)
 
