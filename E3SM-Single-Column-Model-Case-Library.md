@@ -30,7 +30,7 @@
 
 [RACORO - Continental Boundary Layer Clouds](#racoro---continental-boundary-layer-clouds)
 
-[SPARTICUS - Cirrus ](#sparticus )
+[SPARTICUS - Cirrus ](#sparticus---cirrus )
 
 # Background 
 
