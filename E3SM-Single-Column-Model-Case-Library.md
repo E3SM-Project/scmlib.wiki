@@ -1,3 +1,8 @@
+# Directory
+
+**Cases:** 
+[DYCOMS](#RF02)
+
 # Background 
 
 The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended. 
@@ -16,7 +21,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 [ARM95 SCM Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_ARM95.csh)
 
-## ARM97 Deep Cumulus Convection
+## ARM97 - Deep Cumulus Convection
 
 **Overview**: This IOP occurred at the same SGP site as the ARM95 case in June and July of 1997.  Similar to the ARM95 case, this case also features several distinct periods characterized by a wide range of summertime weather conditions. Data from this IOP formed the basis for the ARM/GCSS case 3 SCM/CRM intercomparison by [Xie et al. (2002)](https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1256/003590002320373229) and [Xu et al. (2002)](https://rmets.onlinelibrary.wiley.com/doi/abs/10.1256/003590002321042117). The forcing data was developed using the constrained variational analysis method described in [Zhang and Lin (1997)](https://journals.ametsoc.org/doi/10.1175/1520-0469%281997%29054%3C1503%3ACVAOSD%3E2.0.CO%3B2) and [Zhang et al. (2001)](https://journals.ametsoc.org/doi/full/10.1175/1520-0493%282001%29129%3C0295%3AOAOAID%3E2.0.CO%3B2).
 
