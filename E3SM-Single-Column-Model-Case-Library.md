@@ -12,7 +12,7 @@
 
 [MPACE-B Mixed-Phase Stratocumulus ](#mpace-b---mixed-phase-stratocumulus)
 
-[RICO - Trade-Wind Cumulus ](#rico )
+[RICO - Trade-Wind Cumulus ](#rico---trade-wind-cumulus )
 
 [TWP-ICE Tropical Pacific Warm Pool Deep Convection ](#twp)
 
