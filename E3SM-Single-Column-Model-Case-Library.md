@@ -22,7 +22,7 @@
 
 [DYCOMS RF01 - Nonprecipitating Marine Stratocumulus ](#dycoms-rf01---nonprecipitating-marine-stratocumulus)
 
-[ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#armgcss)
+[ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
 
 # Background 
 
