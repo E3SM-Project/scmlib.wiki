@@ -16,7 +16,7 @@
 
 [TWP-ICE Tropical Pacific Warm Pool Deep Convection ](#twp-ice---tropical-pacific-warm-pool-deep-convection)
 
-[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection ](#toga )
+[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection ](#toga-coare---tropical-pacific-warm-pool-deep-convection )
 
 [BOMEX - Trade Wind Cumulus ](#bomex)
 
