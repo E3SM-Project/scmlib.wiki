@@ -18,7 +18,7 @@
 
 [TOGA-COARE - Tropical Pacific Warm Pool Deep Convection ](#toga-coare---tropical-pacific-warm-pool-deep-convection )
 
-[BOMEX - Trade Wind Cumulus ](#bomex)
+[BOMEX - Trade Wind Cumulus ](#bomex---trade-wind-cumulus)
 
 [DYCOMS RF01 - Nonprecipitating Marine Stratocumulus ](#RF01)
 
