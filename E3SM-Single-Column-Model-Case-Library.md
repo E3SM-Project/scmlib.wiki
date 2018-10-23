@@ -14,7 +14,7 @@
 
 [RICO - Trade-Wind Cumulus ](#rico---trade-wind-cumulus )
 
-[TWP-ICE Tropical Pacific Warm Pool Deep Convection ](#twp)
+[TWP-ICE Tropical Pacific Warm Pool Deep Convection ](#twp-ice---tropical-pacific-warm-pool-deep-convection)
 
 [TOGA-COARE - Tropical Pacific Warm Pool Deep Convection ](#toga )
 
