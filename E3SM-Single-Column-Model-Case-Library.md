@@ -24,6 +24,14 @@
 
 [ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
 
+**Unverified Cases**
+
+[ATEX - Trade Wind Cumuli under a Strong Inversion ](#atex)
+
+[RACORO - Continental Boundary Layer Clouds](#racoro)
+
+[SPARTICUS - Cirrus ](#sparticus )
+
 # Background 
 
 The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended. 
