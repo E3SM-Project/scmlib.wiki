@@ -1,7 +1,7 @@
 # Directory
 
 **Cases:** 
-[DYCOMS](#gate)
+[DYCOMS](#dycoms-rf02---drizzling-subtropical-stratocumulus)
 
 # Background 
 
