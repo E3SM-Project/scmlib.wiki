@@ -24,7 +24,7 @@
 
 [ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
 
-**Unverified Cases**
+**Unverified Cases:**
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion ](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
