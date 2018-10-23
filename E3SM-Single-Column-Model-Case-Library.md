@@ -1,7 +1,7 @@
 # Directory
 
 **Cases:** 
-[DYCOMS](#RF02)
+[DYCOMS](#gate)
 
 # Background 
 
