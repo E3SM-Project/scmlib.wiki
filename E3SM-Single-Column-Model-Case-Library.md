@@ -10,7 +10,7 @@
 
 [GATE - Tropical Atlantic Deep Convection ](#gate---tropical-atlantic-deep-convection)
 
-[MPACE-B Mixed-Phase Stratocumulus ](#mpaceb)
+[MPACE-B Mixed-Phase Stratocumulus ](#mpace-b---mixed-phase-stratocumulus)
 
 [RICO - Trade-Wind Cumulus ](#rico )
 
