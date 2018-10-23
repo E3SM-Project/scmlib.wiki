@@ -26,7 +26,7 @@
 
 **Unverified Cases**
 
-[ATEX - Trade Wind Cumuli under a Strong Inversion ](#atex)
+[ATEX - Trade Wind Cumuli under a Strong Inversion ](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
 [RACORO - Continental Boundary Layer Clouds](#racoro)
 
