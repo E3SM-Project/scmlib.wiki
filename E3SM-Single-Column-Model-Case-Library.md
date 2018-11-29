@@ -32,6 +32,8 @@
 
 [SPARTICUS - Cirrus ](#sparticus---cirrus )
 
+[MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
+
 # Background 
 
 The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended. 
@@ -121,6 +123,12 @@ We have checked that the run script and IOP files for the cases below are free o
 **Overview**: This is a case that simulates the development of shallow cumulus convection over land at the ARM SGP site ([Brown et al. 2002](https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1256/003590002320373210)) from 21 June 1997.  This is a good test case of shallow convection that is an unsteady case and more strong forced, compared to the marine shallow convective cases.  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
 [ARM GCSS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_ARM_shallow.csh)
+
+## MC3E - Mid-latitude Continental Convective Clouds Experiment 
+
+**Overview**: The Midlatitude Continental Convective Clouds Experiment took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility.  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation.  
+
+[MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_MC3E.csh)  
 
 # Unverified Cases 
 
