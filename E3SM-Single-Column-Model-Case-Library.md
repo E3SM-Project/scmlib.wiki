@@ -50,7 +50,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Verification Notes:** This case is simulated with the expected behavior, with dry periods and segments of vigorous deep convection.
 
-[ARM95 SCM Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_ARM95.csh)
+[ARM95 SCM Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ARM95.csh)
 
 ## ARM97 - Deep Cumulus Convection
 
@@ -58,7 +58,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Verification Notes**: This case is simulated with the expected behavior, with dry periods and segments of vigorous deep convection. 
 
-[ARM97 SCM Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_ARM97.csh)
+[ARM97 SCM Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ARM97.csh)
 
 ## DYCOMS RF02 - Drizzling Subtropical Stratocumulus 
 
@@ -66,7 +66,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Verification Notes**: Simulation is initialized with a stratocumulus layer that is maintained once simulation spins up.
 
-[DYCOMS RF02 Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_DYCOMSrf02.csh)
+[DYCOMS RF02 Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYCOMSrf02.csh)
 
 ## GATE - Tropical Atlantic Deep Convection
 
@@ -74,7 +74,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Verification Notes**: This case is simulated with the expected behavior.
 
-[GATE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_GATEIII.csh)
+[GATE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_GATEIII.csh)
 
 ## MPACE-B - Mixed-Phase Stratocumulus 
 
@@ -82,7 +82,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Verification Notes**: The model simulates solid cloud cover for the duration of the run, with contributions from both cloud liquid and cloud ice
 
-[MPACE-B Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_MPACEB.csh)
+[MPACE-B Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MPACEB.csh)
 
 ## RICO - Trade-wind cumulus 
 
@@ -90,7 +90,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Verification Notes**: After and initial spin-up period, the model simulates shallow clouds that are representative of a trade-wind cumulus regime.  However, the clouds are simulated with an oscillatory behavior which as been identified as a behavior by Xue et al. (2017, submitted) due to the interactions between CLUBB and the microphysics. 
 
-[RICO Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_RICO.csh)
+[RICO Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_RICO.csh)
 
 ## TWP-ICE - Tropical Pacific Warm Pool Deep Convection 
 
@@ -98,37 +98,37 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Verification Notes**: This case is simulated with the expected behavior.
 
-[TWP-ICE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_TWP06.csh)
+[TWP-ICE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_TWP06.csh)
 
 ## TOGA-COARE - Tropical Pacific Warm Pool Deep Convection 
 
 **Overview**: This case is based on the tropical ocean - global atmosphere (TOGA) coupled ocean atmosphere response experiment (COARE), which was an IOP that took place from 1 November 1992 through 28 February 1993 in the western pacific warm pool to better understand the principle process responsible for coupling of the ocean and atmosphere.  The IOP forcing file for this case begins on 18 December 1992 and is a 22 day case.
 
-[TOGA-COARE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_TOGAII.csh)
+[TOGA-COARE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_TOGAII.csh)
 
 ## BOMEX - Trade Wind Cumulus 
 
 **Overview**: This case is based on the Barbados Oceanographic and Meteorological Experiment (BOMEX) and represents a case of undisturbed trade wind cumulus under steady-state conditions.  The forcing for this case follows that of the LES intercomparison study of [Siebesma et al. (2003)](https://journals.ametsoc.org/doi/full/10.1175/1520-0469%282003%2960%3C1201%3AALESIS%3E2.0.CO%3B2).  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
-[BOMEX Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_BOMEX.csh)
+[BOMEX Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_BOMEX.csh)
 
 ## DYCOMS RF01 - Nonprecipitating Marine Stratocumulus 
 
 **Overview**: Research flight 1 of the second Dynamics and Chemistry of Marine Stratocumulus field campaign (hereafter DYCOMS RF01) sampled sampled nonprecipitating marine stratocumlus under a strong inversion.  the forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2005)](https://journals.ametsoc.org/doi/full/10.1175/MWR2930.1). The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
-[DYCOMS RF01 Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_DYCOMSrf01.csh)
+[DYCOMS RF01 Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYCOMSrf01.csh)
 
 ## ARM GCSS - Diurnal Cycle of Continental Shallow Convection 
 
 **Overview**: This is a case that simulates the development of shallow cumulus convection over land at the ARM SGP site ([Brown et al. 2002](https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1256/003590002320373210)) from 21 June 1997.  This is a good test case of shallow convection that is an unsteady case and more strong forced, compared to the marine shallow convective cases.  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
-[ARM GCSS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_ARM_shallow.csh)
+[ARM GCSS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ARM_shallow.csh)
 
 ## MC3E - Mid-latitude Continental Convective Clouds Experiment 
 
 **Overview**: The Midlatitude Continental Convective Clouds Experiment took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility.  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation.  
 
-[MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_MC3E.csh)  
+[MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MC3E.csh)  
 
 # Unverified Cases 
 
@@ -138,19 +138,19 @@ We have not checked whether the cases below actually run successfully or provide
 
 **Overview**: This case is based on the Atlantic Trade Wind Experiment (ATEX) that took place in February 1969 in the Atlantic northeast trade wind region.  The forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2001) ](https://journals.ametsoc.org/doi/abs/10.1175/1520-0469%282001%29058%3C1870%3ASOTWCU%3E2.0.CO%3B2) and represents a case of cumulus under broken stratocumulus.
 
-[ATEX Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_ATEX.csh)
+[ATEX Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ATEX.csh)
 
 ## RACORO - Continental Boundary Layer Clouds 
 
 **Overview**: The routine ARM Aerial Facility (AAF) Clouds with Low Liquid Water Depths (CLOWD) Optical Radiative Observations (RACORO, [Vogelmann et al. (2012)](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-11-00189.1)) field campaign was conducted in Oklahoma between January and July of 2009 with the goal of conducting long-term routine flights in the boundary layer liquid water clouds over the DOE ARM SGP site.  This IOP focuses on a 28 day period in May of 2009, which predominately consisted of cumulus convection in the observations.  The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004) ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
 
-[RACORO Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_RACORO.csh)
+[RACORO Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_RACORO.csh)
 
 ## SPARTICUS - Cirrus 
 
 **Overview**: This case is based on the small particles in cirrus clouds (SPARTICUS) field campaign, which took place at the ARM Climate Research Facility from December 2009 through June 2010.  The IOP forcing for this case begins on April 1, 2010 and is 30 days in duration. The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
 
-[SPARTICUS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_acme_scm_SPARTICUS.csh)
+[SPARTICUS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SPARTICUS.csh)
 
 
 
