@@ -24,6 +24,8 @@
 
 [ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
 
+[MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
+
 **Unverified Cases:**
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion ](#atex---trade-wind-cumuli-under-a-strong-inversion)
@@ -31,8 +33,6 @@
 [RACORO - Continental Boundary Layer Clouds](#racoro---continental-boundary-layer-clouds)
 
 [SPARTICUS - Cirrus ](#sparticus---cirrus )
-
-[MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
 
 # Background 
 
