@@ -26,6 +26,8 @@
 
 [MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
 
+[DYNAMO Revelle - Dynamics of the Madden Julian Oscillation](#dynamo-revelle---dynamics-of-the-madden-julian-oscillation)
+
 **Unverified Cases:**
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion ](#atex---trade-wind-cumuli-under-a-strong-inversion)
@@ -128,7 +130,13 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Overview**: The Midlatitude Continental Convective Clouds Experiment took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility.  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation.  
 
-[MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MC3E.csh)  
+[MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MC3E.csh)
+
+## DYNAMO Revelle - Dynamics of the Madden Julian Oscillation
+
+**Overview** This is a 90 day case from the Dynamics of the Madden Julian Oscillation (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected aboard the R/V Roger Revelle operated by the Scripps Institution of Oceanography.  
+
+[DYNAMO Revelle Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYNAMO_revelle.csh) 
 
 # Unverified Cases 
 
