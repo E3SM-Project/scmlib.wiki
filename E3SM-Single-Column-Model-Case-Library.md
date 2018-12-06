@@ -148,7 +148,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 ## TWP-ICE - Tropical Pacific Warm Pool Deep Convection 
 
-**Overview**: This case is based on the Tropical Pacific Warm Pool International Cloud Experiment (TWP-ICE), which was an intense airborne measurement campaign conducted in the region near Darwin, Northern Australia in early 2006 with the goal to describe the properties of tropical cirrus and the convection that leads to their formation.  The IOP forcing file for this case begins on 17 January 2006 and is a 27 day case, and described in [Xie et al. (2010)](https://journals.ametsoc.org/doi/10.1175/2009JCLI3071.1).
+**Overview**: This case is based on the [Tropical Pacific Warm Pool International Cloud Experiment](https://www.arm.gov/research/campaigns/twp2006twp-ice) (TWP-ICE), which was an intense airborne measurement campaign conducted in the region near Darwin, Northern Australia in early 2006 with the goal to describe the properties of tropical cirrus and the convection that leads to their formation.  The IOP forcing file for this case begins on 17 January 2006 and is a 27 day case, and described in [Xie et al. (2010)](https://journals.ametsoc.org/doi/10.1175/2009JCLI3071.1).
 
 **Verification Notes**: This case is simulated with the expected behavior.
 
