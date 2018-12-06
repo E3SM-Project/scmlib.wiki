@@ -108,7 +108,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 ## GOAMAZON - Green Ocean Amazon
 
-**Overview** This is a 23 month case from the Observations and Modeling of the Green Ocean Amazon (GOAMAZON) field campaign ([Martin et al. 2017](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-15-00221.1)).  Observations and forcing are derived from the ARM Mobile Facility, which was located downwind of the city of Manaus, Brazil near Manacapuru from January 2014 to November 2015.  The site was situated so that it experienced the extremes of (i) a pristine atmosphere when the Manaus pollution plume meandered and (ii) heavy pollution and the interactions of that pollution with the natural environment when the plume regularly intersected the site. 
+**Overview** This is a 23 month case from the Observations and Modeling of the [Green Ocean Amazon](https://www.arm.gov/research/campaigns/amf2014goamazon) (GOAMAZON) field campaign ([Martin et al. 2017](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-15-00221.1)).  Observations and forcing are derived from the ARM Mobile Facility, which was located downwind of the city of Manaus, Brazil near Manacapuru from January 2014 to November 2015.  The site was situated so that it experienced the extremes of (i) a pristine atmosphere when the Manaus pollution plume meandered and (ii) heavy pollution and the interactions of that pollution with the natural environment when the plume regularly intersected the site. 
 
 [GOAMAZON Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_GOAMAZON.csh)  
 
