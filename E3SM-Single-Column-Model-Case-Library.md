@@ -94,7 +94,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 ## DYNAMO Revelle - Dynamics of the Madden Julian Oscillation
 
-**Overview** This is a 90 day case from the Dynamics of the Madden Julian Oscillation (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected aboard the R/V Roger Revelle operated by the Scripps Institution of Oceanography.  
+**Overview** This is a 90 day case from the [Dynamics of the Madden Julian Oscillation](https://www.esrl.noaa.gov/csd/groups/csd3/measurements/dynamo/) (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected aboard the R/V Roger Revelle operated by the Scripps Institution of Oceanography.  
 
 [DYNAMO Revelle Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYNAMO_revelle.csh)
 
