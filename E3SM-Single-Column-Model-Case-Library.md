@@ -28,6 +28,8 @@
 
 [DYNAMO Revelle - Dynamics of the Madden Julian Oscillation](#dynamo-revelle---dynamics-of-the-madden-julian-oscillation)
 
+[GOAMAZON - Green Ocean Amazon](#goamazon---green-ocean-amazon)
+
 **Unverified Cases:**
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion ](#atex---trade-wind-cumuli-under-a-strong-inversion)
@@ -137,6 +139,12 @@ We have checked that the run script and IOP files for the cases below are free o
 **Overview** This is a 90 day case from the Dynamics of the Madden Julian Oscillation (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected aboard the R/V Roger Revelle operated by the Scripps Institution of Oceanography.  
 
 [DYNAMO Revelle Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYNAMO_revelle.csh) 
+
+## GOAMAZON - Green Ocean Amazon
+
+**Overview** This is a 23 month case from the Observations and Modeling of the Green Ocean Amazon (GOAMAZON) field campaign([Martin et al. 2017](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-15-00221.1)).  Observations and forcing are derived from the ARM Mobile Facility, which was located downwind of the city of Manaus, Brazil near Manacapuru from January 2014 to November 2015.  The site was situated so that it experienced the extremes of (i) a pristine atmosphere when the Manaus pollution plume meandered and (ii) heavy pollution and the interactions of that pollution with the natural environment when the plume regularly intersected the site. 
+
+[GOAMAZON Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_GOAMAZON.csh)  
 
 # Unverified Cases 
 
