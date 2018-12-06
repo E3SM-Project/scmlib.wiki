@@ -6,29 +6,29 @@
 
 [ARM97 - Deep Cumulus Convection ](#arm97---deep-cumulus-convection)
 
-[DYCOMS RF02 - Drizzling Subtropical Stratocumulus](#dycoms-rf02---drizzling-subtropical-stratocumulus)
-
-[GATE - Tropical Atlantic Deep Convection ](#gate---tropical-atlantic-deep-convection)
-
-[MPACE-B Mixed-Phase Stratocumulus ](#mpace-b---mixed-phase-stratocumulus)
-
-[RICO - Trade-Wind Cumulus ](#rico---trade-wind-cumulus )
-
-[TWP-ICE Tropical Pacific Warm Pool Deep Convection ](#twp-ice---tropical-pacific-warm-pool-deep-convection)
-
-[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection ](#toga-coare---tropical-pacific-warm-pool-deep-convection )
+[ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
 
 [BOMEX - Trade Wind Cumulus ](#bomex---trade-wind-cumulus)
 
 [DYCOMS RF01 - Nonprecipitating Marine Stratocumulus ](#dycoms-rf01---nonprecipitating-marine-stratocumulus)
 
-[ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
-
-[MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
+[DYCOMS RF02 - Drizzling Subtropical Stratocumulus](#dycoms-rf02---drizzling-subtropical-stratocumulus)
 
 [DYNAMO Revelle - Dynamics of the Madden Julian Oscillation](#dynamo-revelle---dynamics-of-the-madden-julian-oscillation)
 
+[GATE - Tropical Atlantic Deep Convection ](#gate---tropical-atlantic-deep-convection)
+
 [GOAMAZON - Green Ocean Amazon](#goamazon---green-ocean-amazon)
+
+[MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
+
+[MPACE-B Mixed-Phase Stratocumulus ](#mpace-b---mixed-phase-stratocumulus)
+
+[RICO - Trade-Wind Cumulus ](#rico---trade-wind-cumulus )
+
+[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection ](#toga-coare---tropical-pacific-warm-pool-deep-convection )
+
+[TWP-ICE Tropical Pacific Warm Pool Deep Convection ](#twp-ice---tropical-pacific-warm-pool-deep-convection)
 
 **Unverified Cases:**
 
@@ -64,6 +64,24 @@ We have checked that the run script and IOP files for the cases below are free o
 
 [ARM97 SCM Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ARM97.csh)
 
+## ARM GCSS - Diurnal Cycle of Continental Shallow Convection 
+
+**Overview**: This is a case that simulates the development of shallow cumulus convection over land at the ARM SGP site ([Brown et al. 2002](https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1256/003590002320373210)) from 21 June 1997.  This is a good test case of shallow convection that is an unsteady case and more strong forced, compared to the marine shallow convective cases.  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
+
+[ARM GCSS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ARM_shallow.csh)
+
+## BOMEX - Trade Wind Cumulus 
+
+**Overview**: This case is based on the Barbados Oceanographic and Meteorological Experiment (BOMEX) and represents a case of undisturbed trade wind cumulus under steady-state conditions.  The forcing for this case follows that of the LES intercomparison study of [Siebesma et al. (2003)](https://journals.ametsoc.org/doi/full/10.1175/1520-0469%282003%2960%3C1201%3AALESIS%3E2.0.CO%3B2).  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
+
+[BOMEX Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_BOMEX.csh)
+
+## DYCOMS RF01 - Nonprecipitating Marine Stratocumulus 
+
+**Overview**: Research flight 1 of the second Dynamics and Chemistry of Marine Stratocumulus field campaign (hereafter DYCOMS RF01) sampled sampled nonprecipitating marine stratocumlus under a strong inversion.  the forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2005)](https://journals.ametsoc.org/doi/full/10.1175/MWR2930.1). The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
+
+[DYCOMS RF01 Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYCOMSrf01.csh)
+
 ## DYCOMS RF02 - Drizzling Subtropical Stratocumulus 
 
 **Overview**: Research flight 2 of the second Dynamics and Chemistry of Marine Stratocumulus field campaign (hereafter DYCOMS RF02) sampled drizzling stratocumulus off the coast of California during the night of 11 July 1999.  Data from this flight formed the basis for a SCM intercomparison by [Wyant et al. (2007)](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2007JD008536) and an LES intercomparison by [Ackerman et al. (2009)](https://journals.ametsoc.org/doi/abs/10.1175/2008MWR2582.1).  This is a classic test case for microphysical processes in stratocumulus, which are a cloud regime that climate models traditionally struggle with and which are critical to the planetary energy budget.  
@@ -72,6 +90,12 @@ We have checked that the run script and IOP files for the cases below are free o
 
 [DYCOMS RF02 Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYCOMSrf02.csh)
 
+## DYNAMO Revelle - Dynamics of the Madden Julian Oscillation
+
+**Overview** This is a 90 day case from the Dynamics of the Madden Julian Oscillation (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected aboard the R/V Roger Revelle operated by the Scripps Institution of Oceanography.  
+
+[DYNAMO Revelle Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYNAMO_revelle.csh)
+
 ## GATE - Tropical Atlantic Deep Convection
 
 **Overview**: This case is based on the Global Atmospheric Research Program's Atlantic Tropical Experiment (GATE, [Houze and Betts 1981](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/RG019i004p00541)), who's goal was to improve basic understanding of topical convection and its role in the global atmospheric circulation.  This is a 20 day case that begins on 30 August 1974.  
@@ -79,6 +103,18 @@ We have checked that the run script and IOP files for the cases below are free o
 **Verification Notes**: This case is simulated with the expected behavior.
 
 [GATE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_GATEIII.csh)
+
+## GOAMAZON - Green Ocean Amazon
+
+**Overview** This is a 23 month case from the Observations and Modeling of the Green Ocean Amazon (GOAMAZON) field campaign ([Martin et al. 2017](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-15-00221.1)).  Observations and forcing are derived from the ARM Mobile Facility, which was located downwind of the city of Manaus, Brazil near Manacapuru from January 2014 to November 2015.  The site was situated so that it experienced the extremes of (i) a pristine atmosphere when the Manaus pollution plume meandered and (ii) heavy pollution and the interactions of that pollution with the natural environment when the plume regularly intersected the site. 
+
+[GOAMAZON Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_GOAMAZON.csh)  
+
+## MC3E - Mid-latitude Continental Convective Clouds Experiment 
+
+**Overview**: The Midlatitude Continental Convective Clouds Experiment took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility.  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation.  
+
+[MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MC3E.csh)
 
 ## MPACE-B - Mixed-Phase Stratocumulus 
 
@@ -96,6 +132,12 @@ We have checked that the run script and IOP files for the cases below are free o
 
 [RICO Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_RICO.csh)
 
+## TOGA-COARE - Tropical Pacific Warm Pool Deep Convection 
+
+**Overview**: This case is based on the tropical ocean - global atmosphere (TOGA) coupled ocean atmosphere response experiment (COARE), which was an IOP that took place from 1 November 1992 through 28 February 1993 in the western pacific warm pool to better understand the principle process responsible for coupling of the ocean and atmosphere.  The IOP forcing file for this case begins on 18 December 1992 and is a 22 day case.
+
+[TOGA-COARE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_TOGAII.csh)
+
 ## TWP-ICE - Tropical Pacific Warm Pool Deep Convection 
 
 **Overview**: This case is based on the Tropical Pacific Warm Pool International Cloud Experiment (TWP-ICE), which was an intense airborne measurement campaign conducted in the region near Darwin, Northern Australia in early 2006 with the goal to describe the properties of tropical cirrus and the convection that leads to their formation.  The IOP forcing file for this case begins on 17 January 2006 and is a 27 day case, and described in [Xie et al. (2010)](https://journals.ametsoc.org/doi/10.1175/2009JCLI3071.1).
@@ -103,48 +145,6 @@ We have checked that the run script and IOP files for the cases below are free o
 **Verification Notes**: This case is simulated with the expected behavior.
 
 [TWP-ICE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_TWP06.csh)
-
-## TOGA-COARE - Tropical Pacific Warm Pool Deep Convection 
-
-**Overview**: This case is based on the tropical ocean - global atmosphere (TOGA) coupled ocean atmosphere response experiment (COARE), which was an IOP that took place from 1 November 1992 through 28 February 1993 in the western pacific warm pool to better understand the principle process responsible for coupling of the ocean and atmosphere.  The IOP forcing file for this case begins on 18 December 1992 and is a 22 day case.
-
-[TOGA-COARE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_TOGAII.csh)
-
-## BOMEX - Trade Wind Cumulus 
-
-**Overview**: This case is based on the Barbados Oceanographic and Meteorological Experiment (BOMEX) and represents a case of undisturbed trade wind cumulus under steady-state conditions.  The forcing for this case follows that of the LES intercomparison study of [Siebesma et al. (2003)](https://journals.ametsoc.org/doi/full/10.1175/1520-0469%282003%2960%3C1201%3AALESIS%3E2.0.CO%3B2).  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
-
-[BOMEX Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_BOMEX.csh)
-
-## DYCOMS RF01 - Nonprecipitating Marine Stratocumulus 
-
-**Overview**: Research flight 1 of the second Dynamics and Chemistry of Marine Stratocumulus field campaign (hereafter DYCOMS RF01) sampled sampled nonprecipitating marine stratocumlus under a strong inversion.  the forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2005)](https://journals.ametsoc.org/doi/full/10.1175/MWR2930.1). The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
-
-[DYCOMS RF01 Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYCOMSrf01.csh)
-
-## ARM GCSS - Diurnal Cycle of Continental Shallow Convection 
-
-**Overview**: This is a case that simulates the development of shallow cumulus convection over land at the ARM SGP site ([Brown et al. 2002](https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1256/003590002320373210)) from 21 June 1997.  This is a good test case of shallow convection that is an unsteady case and more strong forced, compared to the marine shallow convective cases.  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
-
-[ARM GCSS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ARM_shallow.csh)
-
-## MC3E - Mid-latitude Continental Convective Clouds Experiment 
-
-**Overview**: The Midlatitude Continental Convective Clouds Experiment took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility.  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation.  
-
-[MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MC3E.csh)
-
-## DYNAMO Revelle - Dynamics of the Madden Julian Oscillation
-
-**Overview** This is a 90 day case from the Dynamics of the Madden Julian Oscillation (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected aboard the R/V Roger Revelle operated by the Scripps Institution of Oceanography.  
-
-[DYNAMO Revelle Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYNAMO_revelle.csh) 
-
-## GOAMAZON - Green Ocean Amazon
-
-**Overview** This is a 23 month case from the Observations and Modeling of the Green Ocean Amazon (GOAMAZON) field campaign ([Martin et al. 2017](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-15-00221.1)).  Observations and forcing are derived from the ARM Mobile Facility, which was located downwind of the city of Manaus, Brazil near Manacapuru from January 2014 to November 2015.  The site was situated so that it experienced the extremes of (i) a pristine atmosphere when the Manaus pollution plume meandered and (ii) heavy pollution and the interactions of that pollution with the natural environment when the plume regularly intersected the site. 
-
-[GOAMAZON Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_GOAMAZON.csh)  
 
 # Unverified Cases 
 
