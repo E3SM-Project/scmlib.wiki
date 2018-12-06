@@ -172,7 +172,7 @@ We have not checked whether the cases below actually run successfully or provide
 
 ## SPARTICUS - Cirrus 
 
-**Overview**: This case is based on the [Small Particles in Cirrus Clouds](https://www.arm.gov/research/campaigns/aaf2009sparticus] (SPARTICUS) field campaign, which took place at the ARM Climate Research Facility from December 2009 through June 2010.  The IOP forcing for this case begins on April 1, 2010 and is 30 days in duration. The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
+**Overview**: This case is based on the [Small Particles in Cirrus Clouds](https://www.arm.gov/research/campaigns/aaf2009sparticus) (SPARTICUS) field campaign, which took place at the ARM Climate Research Facility from December 2009 through June 2010.  The IOP forcing for this case begins on April 1, 2010 and is 30 days in duration. The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
 
 [SPARTICUS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SPARTICUS.csh)
 
