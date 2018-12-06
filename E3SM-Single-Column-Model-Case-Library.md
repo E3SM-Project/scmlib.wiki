@@ -22,7 +22,9 @@
 
 [MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
 
-[MPACE-B Mixed-Phase Stratocumulus ](#mpace-b---mixed-phase-stratocumulus)
+[MPACE - Mixed-Phase Arctic Cloud Experiment](#mpace---mixed-phase-arctic-cloud-experiment)
+
+[MPACE-B Mixed-Phase Stratocumulus Intercomparison](#mpace-b---mixed-phase-stratocumulus-intercomparison)
 
 [RICO - Trade-Wind Cumulus ](#rico---trade-wind-cumulus )
 
@@ -116,7 +118,13 @@ We have checked that the run script and IOP files for the cases below are free o
 
 [MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MC3E.csh)
 
-## MPACE-B - Mixed-Phase Stratocumulus 
+## MPACE - Mixed-Phase Arctic Cloud Experiment
+
+**Overview**: The Mixed-Phase Arctic Cloud Experiment (MPACE, [Verlinde et al. 2007](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-88-2-205)) sampled clouds over open ocean near Barrow, AK with the goal to collect observations to advance the understanding of the dynamics and microphysical processes in mixed-phase clouds.  This case contains forcing for the entire IOP period.  
+
+[MPACE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MPACE.csh)
+
+## MPACE-B - Mixed-Phase Stratocumulus Intercomparison 
 
 **Overview**: The Mixed-Phase Arctic Cloud Experiment (MPACE, [Verlinde et al. 2007](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-88-2-205)) sampled clouds over open ocean near Barrow, AK with the goal to collect observations to advance the understanding of the dynamics and microphysical processes in mixed-phase clouds.  Here we use the same forcing of that described in the intercomparison of [Klein et al. (2009)](https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.416), which represents a cold-air outbreak mixed-phase stratocumulus cloud. 
 
