@@ -54,7 +54,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 ## AEROSOLINDIRECT - Study of Aerosol Indirect Effects in China
 
-**Overview**: These forcings are derived from observations taken as part of the [Study of Aerosol Indirect Effects in China}(https://www.arm.gov/research/campaigns/amf2008aerosolindirect) (AEROSOLINDIRECT).  The ARM mobile facility was deployed to study the Yangtze delta region in southeast China, the center of the satellite rainfall retrieval anomaly and also the area where the aerosol optical depth distribution in China is maximal.  This is a 29 day case spanning November 2008.  
+**Overview**: These forcings are derived from observations taken as part of the [Study of Aerosol Indirect Effects in China](https://www.arm.gov/research/campaigns/amf2008aerosolindirect) (AEROSOLINDIRECT).  The ARM mobile facility was deployed to study the Yangtze delta region in southeast China, the center of the satellite rainfall retrieval anomaly and also the area where the aerosol optical depth distribution in China is maximal.  This is a 29 day case spanning November 2008.  
 
 [AEROSOLINDIRECT SCM Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_AEROSOLINDIRECT.csh)
 
