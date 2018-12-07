@@ -2,6 +2,8 @@
 
 **Verified Cases:** 
 
+[AEROSOLINDIRECT - Study of Aerosol Indirect Effects in China](#aerosolindirect---study-of-aerosol-indirect-effects-in-china)
+
 [ARM95 - Deep Cumulus Convection ](#arm95---deep-cumulus-convection)
 
 [ARM97 - Deep Cumulus Convection ](#arm97---deep-cumulus-convection)
@@ -49,6 +51,12 @@ The goal of this page is to serve as a reference for running the E3SM SCM, in ad
 # Verified Cases
 
 We have checked that the run script and IOP files for the cases below are free of obvious bugs and design flaws when run in E3SM.
+
+## AEROSOLINDIRECT - Study of Aerosol Indirect Effects in China
+
+**Overview**: These forcings are derived from observations taken as part of the [Study of Aerosol Indirect Effects in China}(https://www.arm.gov/research/campaigns/amf2008aerosolindirect) (AEROSOLINDIRECT).  The ARM mobile facility was deployed to study the Yangtze delta region in southeast China, the center of the satellite rainfall retrieval anomaly and also the area where the aerosol optical depth distribution in China is maximal.  This is a 29 day case spanning November 2008.  
+
+[AEROSOLINDIRECT SCM Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_AEROSOLINDIRECT.csh)
 
 ## ARM95 - Deep Cumulus Convection 
 
