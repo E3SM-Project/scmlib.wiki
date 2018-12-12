@@ -10,7 +10,7 @@
 
 [ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
 
-[ARM - SGP Continuous Forcing (2004 - 2015)](#arm---sgp-continuous-forcing-(-2004---2015-))
+[ARM - SGP Continuous Forcing (2004 - 2015)](#arm---sgp-continuous-forcing)
 
 [BOMEX - Trade Wind Cumulus](#bomex---trade-wind-cumulus)
 
