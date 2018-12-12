@@ -4,15 +4,17 @@
 
 [AEROSOLINDIRECT - Study of Aerosol Indirect Effects in China](#aerosolindirect---study-of-aerosol-indirect-effects-in-china)
 
-[ARM95 - Deep Cumulus Convection ](#arm95---deep-cumulus-convection)
+[ARM95 - Deep Cumulus Convection](#arm95---deep-cumulus-convection)
 
-[ARM97 - Deep Cumulus Convection ](#arm97---deep-cumulus-convection)
+[ARM97 - Deep Cumulus Convection](#arm97---deep-cumulus-convection)
 
-[ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection  ](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
+[ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
 
-[BOMEX - Trade Wind Cumulus ](#bomex---trade-wind-cumulus)
+[ARM - SGP Continuous Forcing](#arm---sgp-continuous-forcing)
 
-[DYCOMS RF01 - Nonprecipitating Marine Stratocumulus ](#dycoms-rf01---nonprecipitating-marine-stratocumulus)
+[BOMEX - Trade Wind Cumulus](#bomex---trade-wind-cumulus)
+
+[DYCOMS RF01 - Nonprecipitating Marine Stratocumulus](#dycoms-rf01---nonprecipitating-marine-stratocumulus)
 
 [DYCOMS RF02 - Drizzling Subtropical Stratocumulus](#dycoms-rf02---drizzling-subtropical-stratocumulus)
 
@@ -20,7 +22,7 @@
 
 [DYNAMO Revelle - Dynamics of the Madden Julian Oscillation](#dynamo-revelle---dynamics-of-the-madden-julian-oscillation)
 
-[GATE - Tropical Atlantic Deep Convection ](#gate---tropical-atlantic-deep-convection)
+[GATE - Tropical Atlantic Deep Convection](#gate---tropical-atlantic-deep-convection)
 
 [GOAMAZON - Green Ocean Amazon](#goamazon---green-ocean-amazon)
 
@@ -30,19 +32,19 @@
 
 [MPACE-B Mixed-Phase Stratocumulus Intercomparison](#mpace-b---mixed-phase-stratocumulus-intercomparison)
 
-[RICO - Trade-Wind Cumulus ](#rico---trade-wind-cumulus )
+[RICO - Trade-Wind Cumulus](#rico---trade-wind-cumulus)
 
-[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection ](#toga-coare---tropical-pacific-warm-pool-deep-convection )
+[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection](#toga-coare---tropical-pacific-warm-pool-deep-convection)
 
-[TWP-ICE Tropical Pacific Warm Pool Deep Convection ](#twp-ice---tropical-pacific-warm-pool-deep-convection)
+[TWP-ICE Tropical Pacific Warm Pool Deep Convection](#twp-ice---tropical-pacific-warm-pool-deep-convection)
 
 **Unverified Cases:**
 
-[ATEX - Trade Wind Cumuli under a Strong Inversion ](#atex---trade-wind-cumuli-under-a-strong-inversion)
+[ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
 [RACORO - Continental Boundary Layer Clouds](#racoro---continental-boundary-layer-clouds)
 
-[SPARTICUS - Cirrus ](#sparticus---cirrus )
+[SPARTICUS - Cirrus ](#sparticus---cirrus)
 
 # Background 
 
@@ -81,6 +83,12 @@ We have checked that the run script and IOP files for the cases below are free o
 **Overview**: This is a case that simulates the development of shallow cumulus convection over land at the ARM SGP site ([Brown et al. 2002](https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1256/003590002320373210)) from 21 June 1997.  This is a good test case of shallow convection that is an unsteady case and more strong forced, compared to the marine shallow convective cases.  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
 [ARM GCSS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ARM_shallow.csh)
+
+## ARM - SGP Continuous Forcing 
+
+**Overview**: This case provides continuous forcing from the ARM Southern Great Plains (SGP) site from January 2004 through December 2015.  It is possible to run this case for the entire 11 year period, but users are encouraged to select a desired subset time period to run on (options provided in the script).  
+
+[ARM SGP Continuous Forcing Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SGP_continuous.csh)
 
 ## BOMEX - Trade Wind Cumulus 
 
