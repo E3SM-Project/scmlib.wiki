@@ -10,7 +10,7 @@
 
 [ARM GCSS Shallow Convection - Diurnal Cycle of Continental Shallow Convection](#arm-gcss---diurnal-cycle-of-continental-shallow-convection)
 
-[ARM - SGP Continuous Forcing](#arm---sgp-continuous-forcing)
+[ARM - SGP Continuous Forcing (2004 - 2015)](#arm---sgp-continuous-forcing-(2004---2015))
 
 [BOMEX - Trade Wind Cumulus](#bomex---trade-wind-cumulus)
 
@@ -84,7 +84,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 [ARM GCSS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ARM_shallow.csh)
 
-## ARM - SGP Continuous Forcing 
+## ARM - SGP Continuous Forcing (2004 - 2015)
 
 **Overview**: This case provides continuous forcing from the ARM Southern Great Plains (SGP) site from January 2004 through December 2015.  It is possible to run this case for the entire 11 year period, but users are encouraged to select a desired subset time period to run on (options provided in the script).  
 
