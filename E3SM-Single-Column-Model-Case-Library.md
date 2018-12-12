@@ -16,6 +16,8 @@
 
 [DYCOMS RF02 - Drizzling Subtropical Stratocumulus](#dycoms-rf02---drizzling-subtropical-stratocumulus)
 
+[DYNAMO North Sounding - Dynamics of the Madden Julian Oscillation](#dynamo-north-sounding---dynamics-of-the-madden-julian-oscillation)
+
 [DYNAMO Revelle - Dynamics of the Madden Julian Oscillation](#dynamo-revelle---dynamics-of-the-madden-julian-oscillation)
 
 [GATE - Tropical Atlantic Deep Convection ](#gate---tropical-atlantic-deep-convection)
@@ -99,6 +101,12 @@ We have checked that the run script and IOP files for the cases below are free o
 **Verification Notes**: Simulation is initialized with a stratocumulus layer that is maintained once simulation spins up.
 
 [DYCOMS RF02 Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYCOMSrf02.csh)
+
+## DYNAMO North Sounding - Dynamics of the Madden Julian Oscillation
+
+**Overview** This is a 90 day case from the [Dynamics of the Madden Julian Oscillation](https://www.esrl.noaa.gov/csd/groups/csd3/measurements/dynamo/) (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected from the north sounding array.  
+
+[DYNAMO North Sounding Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DYNAMO_northsounding.csh)
 
 ## DYNAMO Revelle - Dynamics of the Madden Julian Oscillation
 
