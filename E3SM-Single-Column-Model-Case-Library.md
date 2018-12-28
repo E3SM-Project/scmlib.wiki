@@ -39,6 +39,7 @@
 [TWP-ICE Tropical Pacific Warm Pool Deep Convection](#twp-ice---tropical-pacific-warm-pool-deep-convection)
 
 **Unverified Cases:**
+[ARM SGP - Southern Great Plains Site](#arm-sgp---southern-great-plains-site)
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
@@ -181,6 +182,15 @@ We have checked that the run script and IOP files for the cases below are free o
 # Unverified Cases 
 
 We have not checked whether the cases below actually run successfully or provide credible output.  We are archiving them here in case others need them before we have time to perform any testing.
+
+## ARM SGP - Southern Great Plains Site
+
+**Overview**: This is a series of forcing files from the ARM Southern Great Plains (SGP) site.  This is similar to the ARM Continuous Forcing case, but this contains several periods of forcing that falls outside of that window.  The script provided for this case is set up to run the period that starts on March, 2000 (forcing file SGP0003_iopfile_4scam.nc).  
+
+Note that there are 11 other forcing files available but it is up to the user to enter the correct starting dates and run time in the scripts.  This can easily be done by using nco commands with the forcing files.  Additional forcing files that are available:
+
+1. SGP0009_iopfile_4scam.nc (September, 2000)
+2. SGP0011_iopfile_4scam.nc (November, 2000) 
 
 ## ATEX - Trade Wind Cumuli Under a Strong Inversion
 
