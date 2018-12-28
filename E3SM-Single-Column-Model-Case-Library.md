@@ -202,6 +202,8 @@ Note that there are 11 other forcing files available but it is up to the user to
 10. SGP0211_iopfile_4scam.nc (November, 2002)
 11. SGP0305_iopfile_4scam.nc (May, 2003)
 
+[ARM SGP Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SGP.csh)
+
 ## ATEX - Trade Wind Cumuli Under a Strong Inversion
 
 **Overview**: This case is based on the Atlantic Trade Wind Experiment (ATEX) that took place in February 1969 in the Atlantic northeast trade wind region.  The forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2001) ](https://journals.ametsoc.org/doi/abs/10.1175/1520-0469%282001%29058%3C1870%3ASOTWCU%3E2.0.CO%3B2) and represents a case of cumulus under broken stratocumulus.
