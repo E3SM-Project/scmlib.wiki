@@ -235,17 +235,17 @@ Note that there are 11 other forcing files available but it is up to the user to
 
 Should the user want to run a different period it is up to the user to enter the correct starting dates and run time in the scripts.  This can easily be done by using nco commands with the forcing files.  Additional forcing files that are available:
 
-1. DARWIN_0405_p1_iopfile_4scam.nc (Start date: November 3, 2004; Duration: 5 days)
-2. DARWIN_0405_p2_iopfile_4scam.nc (Start date: November 11, 2004; Duration: 45 days)
-3. DARWIN_0405_p3_iopfile_4scam.nc (Start date: January 6, 2005; Duration: 4 days)
-4. DARWIN_0405_p4_iopfile_4scam.nc (Start date: January 17, 2005; Duration: 6 days)
-5. DARWIN_0405_p5_iopfile_4scam.nc (Start date: January 27, 2005; Duration: 29 days)
-6. DARWIN_0405_p6_iopfile_4scam.nc (Start date: February 28, 2005; Duration: 36 days)
-7. DARWIN_0506_p1_iopfile_4scam.nc (Start date: November 10, 2004; Duration: 156 days)
-8. DARWIN_0506_p2_iopfile_4scam.nc (Start date: April 18, 2005; Duration: 12 days)
-9. DARWIN_0607_p1_iopfile_4scam.nc (Start date: October 12, 2004; Duration: 39 days)
-10. DARWIN_0607_p2_iopfile_4scam.nc (Start date: November 24, 2004; Duration: 42 days)
-11. DARWIN_0607_p3_iopfile_4scam.nc (Start date: January 8, 2005; Duration: 8 days)  
+1. DARWIN_0405_p1_iopfile_4scam.nc (**Start date**: November 3, 2004; **Duration**: 5 days)
+2. DARWIN_0405_p2_iopfile_4scam.nc (**Start date**: November 11, 2004; **Duration**: 45 days)
+3. DARWIN_0405_p3_iopfile_4scam.nc (**Start date**: January 6, 2005; **Duration**: 4 days)
+4. DARWIN_0405_p4_iopfile_4scam.nc (**Start date**: January 17, 2005; **Duration**: 6 days)
+5. DARWIN_0405_p5_iopfile_4scam.nc (**Start date**: January 27, 2005; **Duration**: 29 days)
+6. DARWIN_0405_p6_iopfile_4scam.nc (**Start date**: February 28, 2005; **Duration**: 36 days)
+7. DARWIN_0506_p1_iopfile_4scam.nc (**Start date**: November 10, 2004; **Duration**: 156 days)
+8. DARWIN_0506_p2_iopfile_4scam.nc (**Start date**: April 18, 2005; **Duration**: 12 days)
+9. DARWIN_0607_p1_iopfile_4scam.nc (**Start date**: October 12, 2004; **Duration**: 39 days)
+10. DARWIN_0607_p2_iopfile_4scam.nc (**Start date**: November 24, 2004; **Duration**: 42 days)
+11. DARWIN_0607_p3_iopfile_4scam.nc (**Start date**: January 8, 2005; **Duration**: 8 days)  
 
 [DARWIN Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DARWIN.csh) 
 
