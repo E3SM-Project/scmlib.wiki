@@ -208,18 +208,18 @@ We have not checked whether the cases below actually run successfully or provide
 
 Note that there are 11 other forcing files available but it is up to the user to enter the correct starting dates and run time in the scripts.  This can easily be done by using nco commands with the forcing files.  Additional forcing files that are available:
 
-1. SGP9704_iopfile_4scam.nc (Start date: April 2, 1997; Duration: 21 days)
-2. SGP9706_iopfile_4scam.nc (Start date: June 18, 1997; Duration: 29 days)
-3. SGP9709_iopfile_4scam.nc (Start date: September 15, 1997; Duration: 21 days)
-4. SGP9804_iopfile_4scam.nc (Start date: April 27, 1998; Duration: 21 days)
-5. SGP9901_iopfile_4scam.nc (Start date: January 19, 1999; Duration: 21 days)
-6. SGP9903_iopfile_4scam.nc (Start date: March 1, 1999; Duration: 21 days)
-7. SGP0003_iopfile_4scam.nc (Start date: March 1, 2000; Duration: 21 days)
-8. SGP0009_iopfile_4scam.nc (Start date: September 25, 2000; Duration: 13 days)
-9. SGP0011_iopfile_4scam.nc (Start date: November 27, 2000; Duration: 2 days) 
-10. SGP0205_iopfile_4scam.nc (Start date: May 25, 2002; Duration: 21 days)
-11. SGP0211_iopfile_4scam.nc (Start date: November 6, 2002; Duration: 20 days)
-12. SGP0305_iopfile_4scam.nc (Start date: May 1, 2003; Duration: 30 days)
+1. SGP9704_iopfile_4scam.nc (**Start date**: April 2, 1997; **Duration**: 21 days)
+2. SGP9706_iopfile_4scam.nc (**Start date**: June 18, 1997; **Duration**: 29 days)
+3. SGP9709_iopfile_4scam.nc (**Start date**: September 15, 1997; **Duration**: 21 days)
+4. SGP9804_iopfile_4scam.nc (**Start date**: April 27, 1998; **Duration**: 21 days)
+5. SGP9901_iopfile_4scam.nc (**Start date**: January 19, 1999; **Duration**: 21 days)
+6. SGP9903_iopfile_4scam.nc (**Start date**: March 1, 1999; **Duration**: 21 days)
+7. SGP0003_iopfile_4scam.nc (**Start date**: March 1, 2000; **Duration**: 21 days)
+8. SGP0009_iopfile_4scam.nc (**Start date**: September 25, 2000; **Duration**: 13 days)
+9. SGP0011_iopfile_4scam.nc (**Start date**: November 27, 2000; **Duration**: 2 days) 
+10. SGP0205_iopfile_4scam.nc (**Start date**: May 25, 2002; **Duration**: 21 days)
+11. SGP0211_iopfile_4scam.nc (**Start date**: November 6, 2002; **Duration**: 20 days)
+12. SGP0305_iopfile_4scam.nc (**Start date**: May 1, 2003; **Duration**: 30 days)
 
 [ARM SGP Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SGP.csh)
 
@@ -245,7 +245,9 @@ Should the user want to run a different period it is up to the user to enter the
 8. DARWIN_0506_p2_iopfile_4scam.nc (Start date: April 18, 2005; Duration: 12 days)
 9. DARWIN_0607_p1_iopfile_4scam.nc (Start date: October 12, 2004; Duration: 39 days)
 10. DARWIN_0607_p2_iopfile_4scam.nc (Start date: November 24, 2004; Duration: 42 days)
-11. DARWIN_0607_p3_iopfile_4scam.nc (Start date: January 8, 2005; Duration: 8 days)   
+11. DARWIN_0607_p3_iopfile_4scam.nc (Start date: January 8, 2005; Duration: 8 days)  
+
+[DARWIN Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_DARWIN.csh) 
 
 ## RACORO - Continental Boundary Layer Clouds 
 
