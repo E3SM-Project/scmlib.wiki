@@ -48,6 +48,8 @@
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
+[DARWIN - Forcing from tropical western pacific](#darwin---forcing-from-tropical-western-pacific)
+
 [RACORO - Continental Boundary Layer Clouds](#racoro---continental-boundary-layer-clouds)
 
 [SPARTICUS - Cirrus ](#sparticus---cirrus)
@@ -206,17 +208,18 @@ We have not checked whether the cases below actually run successfully or provide
 
 Note that there are 11 other forcing files available but it is up to the user to enter the correct starting dates and run time in the scripts.  This can easily be done by using nco commands with the forcing files.  Additional forcing files that are available:
 
-1. SGP9704_iopfile_4scam.nc (April, 1997)
-2. SGP9706_iopfile_4scam.nc (June, 1997)
-3. SGP9709_iopfile_4scam.nc (September, 1997)
-4. SGP9804_iopfile_4scam.nc (April, 1998)
-5. SGP9901_iopfile_4scam.nc (January, 1999)
-6. SGP9903_iopfile_4scam.nc (March, 1999)
-7. SGP0009_iopfile_4scam.nc (September, 2000)
-8. SGP0011_iopfile_4scam.nc (November, 2000) 
-9. SGP0205_iopfile_4scam.nc (May, 2002)
-10. SGP0211_iopfile_4scam.nc (November, 2002)
-11. SGP0305_iopfile_4scam.nc (May, 2003)
+1. SGP9704_iopfile_4scam.nc (Start date: April 2, 1997; Duration: 21 days)
+2. SGP9706_iopfile_4scam.nc (Start date: June 18, 1997; Duration: 29 days)
+3. SGP9709_iopfile_4scam.nc (Start date: September 15, 1997; Duration: 21 days)
+4. SGP9804_iopfile_4scam.nc (Start date: April 27, 1998; Duration: 21 days)
+5. SGP9901_iopfile_4scam.nc (Start date: January 19, 1999; Duration: 21 days)
+6. SGP9903_iopfile_4scam.nc (Start date: March 1, 1999; Duration: 21 days)
+7. SGP0003_iopfile_4scam.nc (Start date: March 1, 2000; Duration: 21 days)
+8. SGP0009_iopfile_4scam.nc (Start date: September 25, 2000; Duration: 13 days)
+9. SGP0011_iopfile_4scam.nc (Start date: November 27, 2000; Duration: 2 days) 
+10. SGP0205_iopfile_4scam.nc (Start date: May 25, 2002; Duration: 21 days)
+11. SGP0211_iopfile_4scam.nc (Start date: November 6, 2002; Duration: 20 days)
+12. SGP0305_iopfile_4scam.nc (Start date: May 1, 2003; Duration: 30 days)
 
 [ARM SGP Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SGP.csh)
 
@@ -225,6 +228,24 @@ Note that there are 11 other forcing files available but it is up to the user to
 **Overview**: This case is based on the Atlantic Trade Wind Experiment (ATEX) that took place in February 1969 in the Atlantic northeast trade wind region.  The forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2001) ](https://journals.ametsoc.org/doi/abs/10.1175/1520-0469%282001%29058%3C1870%3ASOTWCU%3E2.0.CO%3B2) and represents a case of cumulus under broken stratocumulus.
 
 [ATEX Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ATEX.csh)
+
+## DARWIN - Forcing from tropical western pacific
+
+**Overview** This is a series of forcing files from the ARM Tropical Western Pacific (TWP) Ocean site, located in Darwin, Australia.  Note that the forcing for this site is not continuous and broken into 11 segments.  The script provided below is configured to run with the first period of forcings taken from the November 03, 2004 for a five day period.
+
+Should the user want to run a different period it is up to the user to enter the correct starting dates and run time in the scripts.  This can easily be done by using nco commands with the forcing files.  Additional forcing files that are available:
+
+1. DARWIN_0405_p1_iopfile_4scam.nc (Start date: November 3, 2004; Duration: 5 days)
+2. DARWIN_0405_p2_iopfile_4scam.nc (Start date: November 11, 2004; Duration: 45 days)
+3. DARWIN_0405_p3_iopfile_4scam.nc (Start date: January 6, 2005; Duration: 4 days)
+4. DARWIN_0405_p4_iopfile_4scam.nc (Start date: January 17, 2005; Duration: 6 days)
+5. DARWIN_0405_p5_iopfile_4scam.nc (Start date: January 27, 2005; Duration: 29 days)
+6. DARWIN_0405_p6_iopfile_4scam.nc (Start date: February 28, 2005; Duration: 36 days)
+7. DARWIN_0506_p1_iopfile_4scam.nc (Start date: November 10, 2004; Duration: 156 days)
+8. DARWIN_0506_p2_iopfile_4scam.nc (Start date: April 18, 2005; Duration: 12 days)
+9. DARWIN_0607_p1_iopfile_4scam.nc (Start date: October 12, 2004; Duration: 39 days)
+10. DARWIN_0607_p2_iopfile_4scam.nc (Start date: November 24, 2004; Duration: 42 days)
+11. DARWIN_0607_p3_iopfile_4scam.nc (Start date: January 8, 2005; Duration: 8 days)   
 
 ## RACORO - Continental Boundary Layer Clouds 
 
