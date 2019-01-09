@@ -26,6 +26,8 @@
 
 [GOAMAZON - Green Ocean Amazon](#goamazon---green-ocean-amazon)
 
+[ISDAC - Indirect and semi-direct aerosol campaign](#isdac---indirect-and-semi-direct-aerosol-campaign)
+
 [MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
 
 [MPACE - Mixed-Phase Arctic Cloud Experiment](#mpace---mixed-phase-arctic-cloud-experiment)
@@ -137,6 +139,12 @@ We have checked that the run script and IOP files for the cases below are free o
 **Overview** This is a 23 month case from the Observations and Modeling of the [Green Ocean Amazon](https://www.arm.gov/research/campaigns/amf2014goamazon) (GOAMAZON) field campaign ([Martin et al. 2017](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-15-00221.1)).  Observations and forcing are derived from the ARM Mobile Facility, which was located downwind of the city of Manaus, Brazil near Manacapuru from January 2014 to November 2015.  The site was situated so that it experienced the extremes of (i) a pristine atmosphere when the Manaus pollution plume meandered and (ii) heavy pollution and the interactions of that pollution with the natural environment when the plume regularly intersected the site. 
 
 [GOAMAZON Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_GOAMAZON.csh)  
+
+## ISDAC - Indirect and semi-direct aerosol campaign 
+
+**Overview**: The [Indirect and semi-direct aerosol campaign](https://www.arm.gov/research/campaigns/aaf2008isdac) is an intensive cloud and aerosol IOP conducted at ARM's North Slope of Alaska (NSA) locale for three weeks in April 2008.  This is a 29 day case.  
+
+[ISDAC Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_ISDAC.csh)
 
 ## MC3E - Mid-latitude Continental Convective Clouds Experiment 
 
