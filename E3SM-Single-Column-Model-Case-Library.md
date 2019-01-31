@@ -54,6 +54,10 @@
 
 [SPARTICUS - Cirrus ](#sparticus---cirrus)
 
+**E3SM Replay Mode**
+
+[REPLAY - Replay a column from an E3SM run](#replay---replay-a-column-from-an-e3sm-run)
+
 # Background 
 
 The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For select verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended. 
@@ -261,5 +265,7 @@ Should the user want to run a different period it is up to the user to enter the
 
 [SPARTICUS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SPARTICUS.csh)
 
+# E3SM Replay Mod
 
+**Overview** The functionality provides the ability to Replay a column from a full E3SM simulation.  This functionality is currently available on E3SM master.  Instructions on how to use this are coming soon!
 
