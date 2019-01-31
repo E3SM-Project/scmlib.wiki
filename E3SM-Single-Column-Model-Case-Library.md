@@ -265,7 +265,9 @@ Should the user want to run a different period it is up to the user to enter the
 
 [SPARTICUS Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SPARTICUS.csh)
 
-## E3SM Replay Mod
+# E3SM Replay Mode
+
+## REPLAY - Replay a column from an E3SM run
 
 **Overview** The functionality provides the ability to Replay a column from a full E3SM simulation.  This functionality is currently available on E3SM master.  Instructions on how to use this are coming soon!
 
