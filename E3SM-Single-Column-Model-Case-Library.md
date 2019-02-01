@@ -269,11 +269,13 @@ Should the user want to run a different period it is up to the user to enter the
 
 ## REPLAY - Replay a column from an E3SM run
 
-**Overview** The functionality provides the ability to Replay a column from a full E3SM simulation.  This feature is NOT available in the E3SMv1 release, however it is available in the E3SM master as of January 9, 2019.  NOTE that currently the E3SM SCM REPLAY option CANNOT currently provide bit-4-bit reproducibility with an E3SM run (this feature will be available in a future PR).  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
+**Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  This feature is NOT available in the E3SMv1 release, however it is available in the E3SM master as of January 9, 2019.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run (this feature will be available in a future PR).  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
 
 Running the E3SM REPLAY option is a multiple phase process:
 
 1. You need to generate the forcing from an E3SM simulation.  To do this, configure your E3SM simulation with the directive "-camiop".  By default, this will generate forcing data at EVERY E3SM time step and for the entire globe and place that data in the *h1* history tape.  This can add up to lots of data very quickly.  Therefore, if there is a particular region of the globe you are interested in, it is strongly advised that you produce forcing for a subset of the globe with the "fincl2lonlat" namelist option.  You can find documentation on this namelist variable in the components/cam/bld/namelist_files/namelist_definition.xml file. 
+
+NOTE: It is advisable to NOT add any additional data to fincl2 in your namelist and make sure you are not inadvertently changing the output frequency for this history tape. 
 
 2.  If you produced forcing data for the entire globe then go directly to step 3.  If you produced data for a subset of the globe then doing an ncdump -h on your *.cam.h1* file you will see that E3SM appended each variable name with the latlon domain bounds, in addition to creating new dimension names.  These need to be renamed before the SCM can run these.  A script is provided below, which can be used to produce a file that the SCM can you.  You must have nco loaded on your machine before you can run this script.
 
@@ -282,4 +284,6 @@ Running the E3SM REPLAY option is a multiple phase process:
 3. Run the E3SM SCM with your forcing file.  You should be using the same E3SM code tag in which you generated the forcing file from.  Please use the E3SM SCM Replay script below and fill out all the required information in the USER DEFINED settings.  After you build the model, you should verify that your namelist settings from your global run and SCM run are as close as possible (compare the atm_in files from the two runs).  If there are significant differences, then change your namelist in your SCM REPLAY script and compile and run again.  
 
 [REPLAY Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_REPLAY.csh)
+
+TIPS: If this is your first time running the REPLAY option it is STRONGLY advised that you test out a short simulation first.  For example, run E3SM for a day or two with your output and make sure this runs in the SCM.  
 
