@@ -162,7 +162,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 ## MC3E - Mid-latitude Continental Convective Clouds Experiment 
 
-**Overview**: The [Midlatitude Continental Convective Clouds Experiment](https://pmm.nasa.gov/science/ground-validation/mid-latitude-continental-convective-clouds-experiment-mc3e) took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility.  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation.  
+**Overview**: The [Midlatitude Continental Convective Clouds Experiment](https://pmm.nasa.gov/science/ground-validation/mid-latitude-continental-convective-clouds-experiment-mc3e) took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility ([Xie et al. 2014](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JD022011)).  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation.  
 
 [MC3E Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MC3E.csh)
 
