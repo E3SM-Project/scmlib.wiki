@@ -98,7 +98,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 ## ARM - SGP Continuous Forcing (2004 - 2015)
 
-**Overview**: This case provides continuous forcing from the [ARM Southern Great Plains (SGP)](https://www.arm.gov/capabilities/observatories/sgp) site from January 2004 through December 2015 ([Xie et al. 2004](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045)), ([Tang et al. 2019](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JD029689)).  It is possible to run this case for the entire 11 year period, but users are encouraged to select a desired subset time period to run on (options provided in the script).  
+**Overview**: This case provides continuous forcing from the [ARM Southern Great Plains (SGP)](https://www.arm.gov/capabilities/observatories/sgp) site from January 2004 through December 2015 ([Xie et al. 2004](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045), [Tang et al. 2019](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JD029689)).  It is possible to run this case for the entire 11 year period, but users are encouraged to select a desired subset time period to run on (options provided in the script).  
 
 [ARM SGP Continuous Forcing Run Script](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_SGP_continuous.csh)
 
