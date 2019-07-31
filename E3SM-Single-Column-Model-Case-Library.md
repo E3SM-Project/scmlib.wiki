@@ -168,7 +168,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 ## MPACE - Mixed-Phase Arctic Cloud Experiment
 
-**Overview**: [The Mixed-Phase Arctic Cloud Experiment](https://www.arm.gov/research/campaigns/nsa2004arcticcld) (MPACE, [Verlinde et al. 2007](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-88-2-205)) sampled clouds over open ocean near Barrow, AK with the goal to collect observations to advance the understanding of the dynamics and microphysical processes in mixed-phase clouds.  This case contains forcing for the entire IOP period.  
+**Overview**: [The Mixed-Phase Arctic Cloud Experiment](https://www.arm.gov/research/campaigns/nsa2004arcticcld) (MPACE, [Verlinde et al. 2007](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-88-2-205), [Xie et al. 2006](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2005JD006950)) sampled clouds over open ocean near Barrow, AK with the goal to collect observations to advance the understanding of the dynamics and microphysical processes in mixed-phase clouds.  This case contains forcing for the entire IOP period.  
 
 [MPACE Run Script ](https://github.com/E3SM-Project/scmlib/blob/master/run_e3sm_scm_MPACE.csh)
 
