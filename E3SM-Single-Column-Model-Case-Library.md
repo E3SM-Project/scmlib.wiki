@@ -62,7 +62,7 @@
 
 The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For select verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended. 
 
-**NOTE** that recent E3SM master (post May 11, 2017, commit: 43c24616cf3ce0d44d680ab816f0ad5e37e4ec67) should be used to run the E3SM SCM.  If not using E3SM git hooks, issue a 'git submodule update --init' when you update to the latest hash of master to get the new submodule (FATES). 
+**NOTE** that the SCM only works in versions of E3SM branched from master after May 11, 2017 (commit: 43c24616cf3ce0d44d680ab816f0ad5e37e4ec67).  If not using E3SM git hooks, issue a 'git submodule update --init' when you update to the latest hash of master to get the new submodule (FATES). 
 
 # Get the Scripts
 
