@@ -6,11 +6,11 @@
 
 # Compile, Configure, and Run the E3SM SCM:
 
-To compile, configure, and run the E3SM SCM, your best resource to get started is to examine one of the run scripts for a verified case on this page. 
+To compile, configure, and run the E3SM SCM, your best resource to get started is to examine one of the run scripts for a verified case on this page. Please clone the E3SM-Project/scmlib repo to obtain the scripts.  Note that the E3SM SCM scripts will do the compile, configuration, and running steps for you.  
 
 **Compile**: Thus far the E3SM SCM has been tested and verified to work on Edison, Anvil, and Livermore Computing machines (specifically Cab and Syrah).  The SCM should work on any E3SM supported machine.  We plan to test/verify that the model works on more machines in the near future.  However, contact Peter Bogenschutz (bogenschutz1-at-llnl.gov) should you have troubles getting running on a specific machine.
 
-**Configure**: SCM cases should include "-scam" in the CAM configure options.  In addition, the grid should be set to T42_T42.  Currently, the E3SM SCM can ONLY be run with the Eulerian dynamical core.  Note that there are plans to remove this dy-core dependency in the near future.  The run scripts on this page set all the necessary configure options to run SCM with E3SMv1 atmosphere. 
+**Configure**: SCM cases should include "-scam" in the CAM configure options.  The run scripts on this page set all the necessary configure options to run SCM with E3SMv1 atmosphere. 
 
 **Run**: The E3SM SCM run scripts include the option of submitting to the machine queue.  Note that since the E3SM SCM uses negligible computational resources, it is more efficient to run interactively (if allowed on your machine).  To avoid submitting to the queue set submitrun to "false" at the top of your run_acme_scm script.  To ensure a successful run you should point your script to a valid IOP file containing the forcing for your case.  If running with the prescribed or observed aerosol option, then you should also have access to the prescribed aerosol file for E3SM 72L model. 
 
