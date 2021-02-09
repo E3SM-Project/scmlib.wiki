@@ -275,6 +275,8 @@ Run script name: run_e3sm_scm_SPARTICUS.csh
 
 **Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  This feature is NOT available in the E3SMv1 release, however it is available in the E3SM master as of January 9, 2019.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run (this feature will be available in a future PR).  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
 
+Please note that the Replay method is currently only compatible with E3SMv1 (support with E3SMv2 coming soon).
+
 Running the E3SM REPLAY option is a multiple phase process:
 
 1. You need to generate the forcing from an E3SM simulation.  To do this, configure your E3SM simulation with the directive "-e3sm_replay" (older versions of the code used the "-camiop" directive).  By default, this will generate forcing data at EVERY E3SM time step and for the entire globe and place that data in the *h1* history tape.  This can add up to lots of data very quickly.  Therefore, if there is a particular region of the globe you are interested in, it is strongly advised that you produce forcing for a subset of the globe with the "fincl2lonlat" namelist option.  You can find documentation on this namelist variable in the components/cam/bld/namelist_files/namelist_definition.xml file. 
