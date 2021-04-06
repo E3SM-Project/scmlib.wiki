@@ -42,7 +42,6 @@
 
 [RICO - Trade-Wind Cumulus](#rico---trade-wind-cumulus)
 
-[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection](#toga-coare---tropical-pacific-warm-pool-deep-convection)
 
 [TWP-ICE Tropical Pacific Warm Pool Deep Convection](#twp-ice---tropical-pacific-warm-pool-deep-convection)
 
@@ -57,6 +56,8 @@
 [RACORO - Continental Boundary Layer Clouds](#racoro---continental-boundary-layer-clouds)
 
 [SPARTICUS - Cirrus ](#sparticus---cirrus)
+
+[TOGA-COARE - Tropical Pacific Warm Pool Deep Convection](#toga-coare---tropical-pacific-warm-pool-deep-convection)
 
 **E3SM Replay Mode**
 
@@ -196,12 +197,6 @@ Run script name: run_e3sm_scm_MPACEB.csh
 
 Run script name: run_e3sm_scm_RICO.csh
 
-## TOGA-COARE - Tropical Pacific Warm Pool Deep Convection 
-
-**Overview**: This case is based on the tropical ocean - global atmosphere (TOGA) coupled ocean atmosphere response experiment (COARE), which was an IOP that took place from 1 November 1992 through 28 February 1993 in the western pacific warm pool to better understand the principle process responsible for coupling of the ocean and atmosphere.  The IOP forcing file for this case begins on 18 December 1992 and is a 22 day case.
-
-Run script name: run_e3sm_scm_TOGAII.csh
-
 ## TWP-ICE - Tropical Pacific Warm Pool Deep Convection 
 
 **Overview**: This case is based on the [Tropical Pacific Warm Pool International Cloud Experiment](https://www.arm.gov/research/campaigns/twp2006twp-ice) (TWP-ICE), which was an intense airborne measurement campaign conducted in the region near Darwin, Northern Australia in early 2006 with the goal to describe the properties of tropical cirrus and the convection that leads to their formation.  The IOP forcing file for this case begins on 17 January 2006 and is a 27 day case, and described in [Xie et al. (2010)](https://journals.ametsoc.org/doi/10.1175/2009JCLI3071.1).
@@ -272,6 +267,14 @@ Run script name: run_e3sm_scm_RACORO.csh
 **Overview**: This case is based on the [Small Particles in Cirrus Clouds](https://www.arm.gov/research/campaigns/aaf2009sparticus) (SPARTICUS) field campaign, which took place at the ARM Climate Research Facility from December 2009 through June 2010.  The IOP forcing for this case begins on April 1, 2010 and is 30 days in duration. The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
 
 Run script name: run_e3sm_scm_SPARTICUS.csh
+
+## TOGA-COARE - Tropical Pacific Warm Pool Deep Convection 
+
+**Overview**: This case is based on the tropical ocean - global atmosphere (TOGA) coupled ocean atmosphere response experiment (COARE), which was an IOP that took place from 1 November 1992 through 28 February 1993 in the western pacific warm pool to better understand the principle process responsible for coupling of the ocean and atmosphere.  The IOP forcing file for this case begins on 18 December 1992 and is a 22 day case.
+
+NOTE, case is currently broken.  Please do not run at the moment (fix coming).
+
+Run script name: run_e3sm_scm_TOGAII.csh
 
 # E3SM Replay Mode
 
