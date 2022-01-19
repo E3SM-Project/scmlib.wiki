@@ -2,6 +2,8 @@
 
 To obtain scripts to run the E3SM SCM please clone The E3SM-Project/scmlib repo.  Simply select your desired case and modify the required input in the header (relating to the machine you are using and output paths etc.).
 
+**HINT**
+
 # Input Data
 
 All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the E3SM SCM out-of-the-box regardless of machine used.
