@@ -1,4 +1,4 @@
-Welcome to the E3SM Single-Column Model!
+Welcome to the E3SM Single-Column Model!  This page should provide sufficient resources for you to run the E3SM SCM.  Should you encounter difficulties or questions Peter Bogenschutz (LLNL) is the main contact point (bogenschutz1@llnl.gov).
 
 Reference: [Bogenschutz et al. 2020](https://gmd.copernicus.org/articles/13/4443/2020/gmd-13-4443-2020.html)
 
