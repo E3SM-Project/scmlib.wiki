@@ -73,7 +73,7 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
-[GATEIDEAL - Tropical Atlantic Deep Convection](#gateidea---tropical-atlantic-deep-convection)
+[GATEIDEAL - Tropical Atlantic Deep Convection](#gateideal---tropical-atlantic-deep-convection)
 
 [LBA - Transition from Shallow to Deep Convection](#lba---transition-from-shallow-to-deep-convection)
 
