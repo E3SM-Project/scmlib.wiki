@@ -1,6 +1,15 @@
+# Introduction
+
+This page describes the Intensive Observation Period (IOP) Cases that can be run with either:
+1) The E3SM Single Column Model (SCM)
+2) The Double Periodic configuration of SCREAM (DP-SCREAM) cloud resolving model
+
+This page gives a description of all the cases in our library. 
+
 # Reference
 
-[Bogenschutz et al. 2020](https://gmd.copernicus.org/articles/13/4443/2020/gmd-13-4443-2020.html)
+E3SM SCM: [Bogenschutz et al. 2020](https://gmd.copernicus.org/articles/13/4443/2020/gmd-13-4443-2020.html)
+DP-SCREAM: Forthcoming
 
 # Directory
 
