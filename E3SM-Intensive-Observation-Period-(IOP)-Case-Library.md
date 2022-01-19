@@ -2,7 +2,7 @@
 
 This page describes the Intensive Observation Period (IOP) Cases that can be run with either:
 1) [The E3SM Single Column Model (SCM)](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Single-Column-Model-Home)
-2) The Double Periodic configuration of SCREAM (DP-SCREAM) cloud resolving model
+2) [The Doubly Periodic configuration of SCREAM (DP-SCREAM) cloud resolving model](https://github.com/E3SM-Project/scmlib/wiki/Doubly-Periodic-SCREAM-Home)
 
 This page gives a description of all the cases in our library, which can be run in either of the above configurations.  For each case below, a brief orientation to the case is given along with a description of why you may want to use it.   
 
