@@ -1,16 +1,19 @@
+# Scripts
+
+To obtain scripts to run the E3SM SCM please clone The E3SM-Project/scmlib repo.  Simply select your desired case and modify the required input in the header (relating to the machine you are using and output paths etc.).
+
 # Input Data
 
-**Initial Condition**: The initial condition file needed (72L Eulerian dynamical core) is installed on most commonly run machines (i.e. NERSC, LC, Anvil, etc).  Should you run on a different machine where this file is not installed, this file has been uploaded to the E3SM input data server and should automatically download upon case submission.
+All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the E3SM SCM out-of-the-box regardless of machine used.
 
-**Prescribed Aerosol**: If running with the prescribed aerosol specification option then you will also need access to the MAM4 72L prescribed aerosol file.  This is also installed on most commonly run machine, else this file is on the E3SM input data server.
+# Code
 
-# Compile, Configure, and Run the E3SM SCM:
+You should be running with one of the following three options:
+1) Most current master of E3SM
+2) E3SM v1 official release code
+3) E3SM v2 official release code
 
-To compile, configure, and run the E3SM SCM, your best resource to get started is to examine one of the run scripts for a verified case on this page. Please clone the E3SM-Project/scmlib repo to obtain the scripts.  Note that the E3SM SCM scripts will do the compile, configuration, and running steps for you.  
-
-**Compile**: Thus far the E3SM SCM has been tested and verified to work on NERSC, Anvil, and Livermore Computing machines (specifically quartz and Syrah).  The SCM should work on any supported (or commonly run) E3SM machine.    However, contact Peter Bogenschutz (bogenschutz1-at-llnl.gov) should you have troubles getting running on a specific machine.
-
-**Configure**: SCM cases should include "-scam" in the CAM configure options.  The run scripts on this page set all the necessary configure options to run SCM with E3SMv1 atmosphere.  
+The scripts are only supported for these three options.  If running an older master code version (say a development code in between v1 and v2), then the scripts may not work as designed and there will be some work on your end to get them running. 
 
 # Add a Case
 
