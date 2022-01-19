@@ -73,7 +73,7 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
-[GATEIDEAL - Idealized version of GATE - Atlantic Deep Convection](#gateidea---atlantic-deep-convection)
+[GATEIDEAL - Tropical Atlantic Deep Convection](#gateidea---tropical-atlantic-deep-convection)
 
 [LBA - Transition from Shallow to Deep Convection](#lba---transition-from-shallow-to-deep-convection)
 
@@ -268,11 +268,11 @@ E3SM SCM run script name: run_e3sm_scm_ATEX.csh
 
 ## LBA - Transition From Shallow to Deep Convection
 
-** Coming Soon**
+**Coming Soon**
 
 ## RCE - Radiative Convective Equilibrium
 
-** Coming Soon**
+**Coming Soon**
 
 ## SPARTICUS - Cirrus 
 
