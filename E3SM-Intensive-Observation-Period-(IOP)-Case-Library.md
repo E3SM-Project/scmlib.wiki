@@ -97,8 +97,8 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Overview**: This case is based on the IOP that took place in the Southern Great Plains (SGP) in July 1995, which covered a total of 30 days.  This is a convectively driven case [Zhang and Lin (1997)](https://journals.ametsoc.org/doi/10.1175/1520-0469%281997%29054%3C1503%3ACVAOSD%3E2.0.CO%3B2) with a period that contained a wide range of summertime weather conditions.  The first segment of this case is dominated by local convection and frequent heavy precipitation, while the second segment was generally clear and hot.  The last segment of the case was affected by a large, convective complex with sustained precipitation. Data from this IOP formed the basis for the ARM/GCSS Case 1 SCM intercomparison by [Ghan et al. (2000)](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/1999JD900971). The forcing data was developed using the constrained variational analysis method described in [Zhang and Lin (1997)](https://journals.ametsoc.org/doi/10.1175/1520-0469%281997%29054%3C1503%3ACVAOSD%3E2.0.CO%3B2) and [Zhang et al. (2001)](https://journals.ametsoc.org/doi/full/10.1175/1520-0493%282001%29129%3C0295%3AOAOAID%3E2.0.CO%3B2).
 
-E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_ARM95.csh
-DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_AEROSOLINDIRECT.csh
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_ARM95.csh
+* DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_AEROSOLINDIRECT.csh
 
 ## ARM97 - Deep Cumulus Convection
 
