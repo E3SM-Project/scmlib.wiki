@@ -93,15 +93,11 @@ E3SM SCM run script name: run_e3sm_scm_AEROSOLINDIRECT.csh
 
 **Overview**: This case is based on the IOP that took place in the Southern Great Plains (SGP) in July 1995, which covered a total of 30 days.  This is a convectively driven case [Zhang and Lin (1997)](https://journals.ametsoc.org/doi/10.1175/1520-0469%281997%29054%3C1503%3ACVAOSD%3E2.0.CO%3B2) with a period that contained a wide range of summertime weather conditions.  The first segment of this case is dominated by local convection and frequent heavy precipitation, while the second segment was generally clear and hot.  The last segment of the case was affected by a large, convective complex with sustained precipitation. Data from this IOP formed the basis for the ARM/GCSS Case 1 SCM intercomparison by [Ghan et al. (2000)](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/1999JD900971). The forcing data was developed using the constrained variational analysis method described in [Zhang and Lin (1997)](https://journals.ametsoc.org/doi/10.1175/1520-0469%281997%29054%3C1503%3ACVAOSD%3E2.0.CO%3B2) and [Zhang et al. (2001)](https://journals.ametsoc.org/doi/full/10.1175/1520-0493%282001%29129%3C0295%3AOAOAID%3E2.0.CO%3B2).
 
-**Verification Notes:** This case is simulated with the expected behavior, with dry periods and segments of vigorous deep convection.
-
 E3SM SCM run script name: run_e3sm_scm_ARM95.csh
 
 ## ARM97 - Deep Cumulus Convection
 
 **Overview**: This IOP occurred at the same SGP site as the ARM95 case in June and July of 1997.  Similar to the ARM95 case, this case also features several distinct periods characterized by a wide range of summertime weather conditions. Data from this IOP formed the basis for the ARM/GCSS case 3 SCM/CRM intercomparison by [Xie et al. (2002)](https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1256/003590002320373229) and [Xu et al. (2002)](https://rmets.onlinelibrary.wiley.com/doi/abs/10.1256/003590002321042117). The forcing data was developed using the constrained variational analysis method described in [Zhang and Lin (1997)](https://journals.ametsoc.org/doi/10.1175/1520-0469%281997%29054%3C1503%3ACVAOSD%3E2.0.CO%3B2) and [Zhang et al. (2001)](https://journals.ametsoc.org/doi/full/10.1175/1520-0493%282001%29129%3C0295%3AOAOAID%3E2.0.CO%3B2).
-
-**Verification Notes**: This case is simulated with the expected behavior, with dry periods and segments of vigorous deep convection. 
 
 E3SM SCM run script name: run_e3sm_scm_ARM97.csh
 
@@ -153,8 +149,6 @@ E3SM SCM run script name: run_e3sm_scm_DYCOMSrf01.csh
 
 **Overview**: Research flight 2 of the second Dynamics and Chemistry of Marine Stratocumulus field campaign (hereafter DYCOMS RF02) sampled drizzling stratocumulus off the coast of California during the night of 11 July 1999.  Data from this flight formed the basis for a SCM intercomparison by [Wyant et al. (2007)](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2007JD008536) and an LES intercomparison by [Ackerman et al. (2009)](https://journals.ametsoc.org/doi/abs/10.1175/2008MWR2582.1).  This is a classic test case for microphysical processes in stratocumulus, which are a cloud regime that climate models traditionally struggle with and which are critical to the planetary energy budget.  
 
-**Verification Notes**: Simulation is initialized with a stratocumulus layer that is maintained once simulation spins up.
-
 E3SM SCM run script name: run_e3sm_scm_DYCOMSrf02.csh
 
 ## DYNAMO AMIE - Dynamics of the Madden Julian Oscillation
@@ -178,8 +172,6 @@ E3SM SCM run script name: run_e3sm_scm_DYNAMO_revelle.csh
 ## GATE - Tropical Atlantic Deep Convection
 
 **Overview**: This case is based on the Global Atmospheric Research Program's Atlantic Tropical Experiment (GATE, [Houze and Betts 1981](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/RG019i004p00541)), who's goal was to improve basic understanding of topical convection and its role in the global atmospheric circulation.  This is a 20 day case that begins on 30 August 1974.  
-
-**Verification Notes**: This case is simulated with the expected behavior.
 
 E3SM SCM run script name: run_e3sm_scm_GATEIII.csh
 
@@ -211,8 +203,6 @@ E3SM SCM run script name: run_e3sm_scm_MPACE.csh
 
 **Overview**: The Mixed-Phase Arctic Cloud Experiment (MPACE, [Verlinde et al. 2007](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-88-2-205)) sampled clouds over open ocean near Barrow, AK with the goal to collect observations to advance the understanding of the dynamics and microphysical processes in mixed-phase clouds.  Here we use the same forcing of that described in the intercomparison of [Klein et al. (2009)](https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.416), which represents a cold-air outbreak mixed-phase stratocumulus cloud. 
 
-**Verification Notes**: The model simulates solid cloud cover for the duration of the run, with contributions from both cloud liquid and cloud ice
-
 E3SM SCM run script name: run_e3sm_scm_MPACEB.csh
 
 ## RACORO - Continental Boundary Layer Clouds 
@@ -225,15 +215,11 @@ E3SM SCM run script name: run_e3sm_scm_RACORO.csh
 
 **Overview**: Rain in Cumulus over the Ocean (RICO) was a field campaign that took place during November 2004 through January 2005 in the trades over western Africa ([Rauber et al. 2007 ](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-88-12-1912)).  The main goal of the campaign was to measure processes related to the formation of rain in shallow cumulus and how precipitation modifies the structure and ensembles of trade wind clouds.  This case uses the same forcing and setup as that used in the RICO LES intercomparison study of [VanZanten et al. (2011) ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2011MS000056).  RICO is a good test of maritime shallow convection, but since its forcing is a composite over many days, it is difficult to compare directly against observations.  
 
-**Verification Notes**: After and initial spin-up period, the model simulates shallow clouds that are representative of a trade-wind cumulus regime.  However, the clouds are simulated with an oscillatory behavior which as been identified as a behavior by Xue et al. (2017, submitted) due to the interactions between CLUBB and the microphysics. 
-
 E3SM SCM run script name: run_e3sm_scm_RICO.csh
 
 ## TWP-ICE - Tropical Pacific Warm Pool Deep Convection 
 
 **Overview**: This case is based on the [Tropical Pacific Warm Pool International Cloud Experiment](https://www.arm.gov/research/campaigns/twp2006twp-ice) (TWP-ICE), which was an intense airborne measurement campaign conducted in the region near Darwin, Northern Australia in early 2006 with the goal to describe the properties of tropical cirrus and the convection that leads to their formation.  The IOP forcing file for this case begins on 17 January 2006 and is a 27 day case, and described in [Xie et al. (2010)](https://journals.ametsoc.org/doi/10.1175/2009JCLI3071.1).
-
-**Verification Notes**: This case is simulated with the expected behavior.
 
 E3SM SCM run script name: run_e3sm_scm_TWP06.csh
 
