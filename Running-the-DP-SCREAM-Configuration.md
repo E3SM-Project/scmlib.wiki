@@ -1,6 +1,12 @@
 # Scripts
 
-To obtain scripts to run DP-SCREAM please contact bogenschutz1@llnl.gov.  Please understand that DP-SCREAM is currently in beta testing mode and access is required from Peter Bogenschutz at this time.  We anticipate an official release to the community around Spring 2022, during which this page will be updated.
+To obtain scripts to run the E3SM SCM please:
+1) clone The E3SM-Project/scmlib repo.  
+2) Find the SCM scripts in the top level directory named DP_SCREAM_scripts.
+
+Simply select your desired case and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).
+
+**Please understand that DP-SCREAM is currently in beta testing mode and access is required from Peter Bogenschutz at this time**.  We anticipate an official release to the community around Spring 2022, during which this page will be updated.
 
 # Domain Size and Resolution Settings
 
