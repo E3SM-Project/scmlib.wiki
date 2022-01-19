@@ -15,6 +15,8 @@ Each configuration requires different scripts to run.
 
 # References
 
+If you use either E3SM SCM or DP-SCREAM in publication or presentation, please cite the appropriate reference:
+
 E3SM SCM: [Bogenschutz et al. 2020](https://gmd.copernicus.org/articles/13/4443/2020/gmd-13-4443-2020.html)
 
 DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
