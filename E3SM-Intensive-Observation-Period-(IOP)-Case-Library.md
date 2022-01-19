@@ -4,10 +4,7 @@ This page describes the Intensive Observation Period (IOP) Cases that can be run
 1) [The E3SM Single Column Model (SCM)](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Single-Column-Model-Home)
 2) The Double Periodic configuration of SCREAM (DP-SCREAM) cloud resolving model
 
-This page gives a description of all the cases in our library, which can be run in either of the above configurations.
-
-
-The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For select verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended.   
+This page gives a description of all the cases in our library, which can be run in either of the above configurations.  For each case below, a brief orientation to the case is given along with a description of why you may want to use it.   
 
 # Get the Scripts
 
@@ -36,6 +33,8 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 [ARM - SGP Continuous Forcing (2004 - 2015)](#arm---sgp-continuous-forcing-(2004---2015))
 
 [BOMEX - Trade Wind Cumulus](#bomex---trade-wind-cumulus)
+
+[DARWIN - Forcing from tropical western pacific](#darwin---forcing-from-tropical-western-pacific)
 
 [DYCOMS RF01 - Nonprecipitating Marine Stratocumulus](#dycoms-rf01---nonprecipitating-marine-stratocumulus)
 
@@ -71,8 +70,6 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
-[DARWIN - Forcing from tropical western pacific](#darwin---forcing-from-tropical-western-pacific)
-
 [SPARTICUS - Cirrus ](#sparticus---cirrus)
 
 [TOGA-COARE - Tropical Pacific Warm Pool Deep Convection](#toga-coare---tropical-pacific-warm-pool-deep-convection)
@@ -83,7 +80,7 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 # Verified Cases
 
-We have checked that the run script and IOP files for the cases below are free of obvious bugs and design flaws when run in E3SM SCM.
+We have checked that the run script and IOP files for the cases below are free of obvious bugs and design flaws when run in E3SM SCM.  Unverified cases do not mean they are necessarily flawed, just that they we have not rigorously tested them. 
 
 ## AEROSOLINDIRECT - Study of Aerosol Indirect Effects in China
 
@@ -124,6 +121,26 @@ Run script name: run_e3sm_scm_SGP_continuous.csh
 **Overview**: This case is based on the Barbados Oceanographic and Meteorological Experiment (BOMEX) and represents a case of undisturbed trade wind cumulus under steady-state conditions.  The forcing for this case follows that of the LES intercomparison study of [Siebesma et al. (2003)](https://journals.ametsoc.org/doi/full/10.1175/1520-0469%282003%2960%3C1201%3AALESIS%3E2.0.CO%3B2).  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
 Run script name: run_e3sm_scm_BOMEX.csh
+
+## DARWIN - Forcing from tropical western pacific
+
+**Overview** This is a series of forcing files from the ARM Tropical Western Pacific (TWP) Ocean site, located in Darwin, Australia.  Note that the forcing for this site is not continuous and broken into 11 segments.  The script provided below is configured to run with the first period of forcings taken from the November 03, 2004 for a five day period.
+
+Should the user want to run a different period it is up to the user to enter the correct starting dates and run time in the scripts.  This can easily be done by using nco commands with the forcing files.  Additional forcing files that are available:
+
+1. DARWIN_0405_p1_iopfile_4scam.nc (**Start date**: November 3, 2004; **Duration**: 5 days)
+2. DARWIN_0405_p2_iopfile_4scam.nc (**Start date**: November 11, 2004; **Duration**: 45 days)
+3. DARWIN_0405_p3_iopfile_4scam.nc (**Start date**: January 6, 2005; **Duration**: 4 days)
+4. DARWIN_0405_p4_iopfile_4scam.nc (**Start date**: January 17, 2005; **Duration**: 6 days)
+5. DARWIN_0405_p5_iopfile_4scam.nc (**Start date**: January 27, 2005; **Duration**: 29 days)
+6. DARWIN_0405_p6_iopfile_4scam.nc (**Start date**: February 28, 2005; **Duration**: 36 days)
+7. DARWIN_0506_p1_iopfile_4scam.nc (**Start date**: November 10, 2004; **Duration**: 156 days)
+8. DARWIN_0506_p2_iopfile_4scam.nc (**Start date**: April 18, 2005; **Duration**: 12 days)
+9. DARWIN_0607_p1_iopfile_4scam.nc (**Start date**: October 12, 2004; **Duration**: 39 days)
+10. DARWIN_0607_p2_iopfile_4scam.nc (**Start date**: November 24, 2004; **Duration**: 42 days)
+11. DARWIN_0607_p3_iopfile_4scam.nc (**Start date**: January 8, 2005; **Duration**: 8 days)  
+
+Run script name: run_e3sm_scm_DARWIN.csh
 
 ## DYCOMS RF01 - Nonprecipitating Marine Stratocumulus 
 
@@ -249,26 +266,6 @@ Run script name: run_e3sm_scm_SGP.csh
 **Overview**: This case is based on the Atlantic Trade Wind Experiment (ATEX) that took place in February 1969 in the Atlantic northeast trade wind region.  The forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2001) ](https://journals.ametsoc.org/doi/abs/10.1175/1520-0469%282001%29058%3C1870%3ASOTWCU%3E2.0.CO%3B2) and represents a case of cumulus under broken stratocumulus.
 
 Run script name: run_e3sm_scm_ATEX.csh
-
-## DARWIN - Forcing from tropical western pacific
-
-**Overview** This is a series of forcing files from the ARM Tropical Western Pacific (TWP) Ocean site, located in Darwin, Australia.  Note that the forcing for this site is not continuous and broken into 11 segments.  The script provided below is configured to run with the first period of forcings taken from the November 03, 2004 for a five day period.
-
-Should the user want to run a different period it is up to the user to enter the correct starting dates and run time in the scripts.  This can easily be done by using nco commands with the forcing files.  Additional forcing files that are available:
-
-1. DARWIN_0405_p1_iopfile_4scam.nc (**Start date**: November 3, 2004; **Duration**: 5 days)
-2. DARWIN_0405_p2_iopfile_4scam.nc (**Start date**: November 11, 2004; **Duration**: 45 days)
-3. DARWIN_0405_p3_iopfile_4scam.nc (**Start date**: January 6, 2005; **Duration**: 4 days)
-4. DARWIN_0405_p4_iopfile_4scam.nc (**Start date**: January 17, 2005; **Duration**: 6 days)
-5. DARWIN_0405_p5_iopfile_4scam.nc (**Start date**: January 27, 2005; **Duration**: 29 days)
-6. DARWIN_0405_p6_iopfile_4scam.nc (**Start date**: February 28, 2005; **Duration**: 36 days)
-7. DARWIN_0506_p1_iopfile_4scam.nc (**Start date**: November 10, 2004; **Duration**: 156 days)
-8. DARWIN_0506_p2_iopfile_4scam.nc (**Start date**: April 18, 2005; **Duration**: 12 days)
-9. DARWIN_0607_p1_iopfile_4scam.nc (**Start date**: October 12, 2004; **Duration**: 39 days)
-10. DARWIN_0607_p2_iopfile_4scam.nc (**Start date**: November 24, 2004; **Duration**: 42 days)
-11. DARWIN_0607_p3_iopfile_4scam.nc (**Start date**: January 8, 2005; **Duration**: 8 days)  
-
-Run script name: run_e3sm_scm_DARWIN.csh
 
 ## SPARTICUS - Cirrus 
 
