@@ -18,7 +18,7 @@ E3SM SCM: [Bogenschutz et al. 2020](https://gmd.copernicus.org/articles/13/4443/
 
 DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
-# Directory
+# Directory of Cases
 
 **Verified Cases:** 
 
