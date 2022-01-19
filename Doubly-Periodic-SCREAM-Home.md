@@ -6,6 +6,6 @@ Reference: Bogenschutz et al. 2022 (in preparation)
 
 Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library)
 
-Access to: [Scripts and Information for running DP-SCREAM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-E3SM-Single-Column-Model)
+Access to: [Scripts and Information for running DP-SCREAM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-DP-SCREAM-Configuration)
 
 Access to: DP-SCREAM Diagnostics (coming soon!)
