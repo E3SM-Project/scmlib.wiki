@@ -90,8 +90,8 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Overview**: These forcings are derived from observations taken as part of the [Study of Aerosol Indirect Effects in China](https://www.arm.gov/research/campaigns/amf2008aerosolindirect) (AEROSOLINDIRECT).  The ARM mobile facility was deployed to study the Yangtze delta region in southeast China, the center of the satellite rainfall retrieval anomaly and also the area where the aerosol optical depth distribution in China is maximal.  This is a 29 day case spanning November 2008.  
 
--E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_AEROSOLINDIRECT.csh
--DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_AEROSOLINDIRECT.csh
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_AEROSOLINDIRECT.csh
+* DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_AEROSOLINDIRECT.csh
 
 ## ARM95 - Deep Cumulus Convection 
 
