@@ -73,6 +73,12 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
+[GATEIDEAL - Idealized version of GATE - Atlantic Deep Convection](#gateidea---atlantic-deep-convection)
+
+[LBA - Transition from Shallow to Deep Convection](#lba---transition-from-shallow-to-deep-convection)
+
+[RCE - Radiative Convective Equilibrium](#rce---radiative-convective-equilibrium)
+
 [SPARTICUS - Cirrus ](#sparticus---cirrus)
 
 [TOGA-COARE - Tropical Pacific Warm Pool Deep Convection](#toga-coare---tropical-pacific-warm-pool-deep-convection)
@@ -255,6 +261,18 @@ E3SM SCM run script name: run_e3sm_scm_SGP.csh
 **Overview**: This case is based on the Atlantic Trade Wind Experiment (ATEX) that took place in February 1969 in the Atlantic northeast trade wind region.  The forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2001) ](https://journals.ametsoc.org/doi/abs/10.1175/1520-0469%282001%29058%3C1870%3ASOTWCU%3E2.0.CO%3B2) and represents a case of cumulus under broken stratocumulus.
 
 E3SM SCM run script name: run_e3sm_scm_ATEX.csh
+
+## GATEIDEAL - Atlantic Deep Convection
+
+**Coming Soon**
+
+## LBA - Transition From Shallow to Deep Convection
+
+** Coming Soon**
+
+## RCE - Radiative Convective Equilibrium
+
+** Coming Soon**
 
 ## SPARTICUS - Cirrus 
 
