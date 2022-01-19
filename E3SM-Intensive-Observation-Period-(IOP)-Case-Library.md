@@ -4,7 +4,10 @@ This page describes the Intensive Observation Period (IOP) Cases that can be run
 1) [The E3SM Single Column Model (SCM)](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Single-Column-Model-Home)
 2) The Double Periodic configuration of SCREAM (DP-SCREAM) cloud resolving model
 
-This page gives a description of all the cases in our library, which can be run in either of the above configurations.  
+This page gives a description of all the cases in our library, which can be run in either of the above configurations.
+
+
+The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For select verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended.   
 
 # Get the Scripts
 
@@ -79,15 +82,9 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [REPLAY - Replay a column from an E3SM run](#replay---replay-a-column-from-an-e3sm-run)
 
-# Background 
-
-The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For select verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended. 
-
-**NOTE** that the SCM only works in versions of E3SM branched from master after May 11, 2017 (commit: 43c24616cf3ce0d44d680ab816f0ad5e37e4ec67).  If not using E3SM git hooks, issue a 'git submodule update --init' when you update to the latest hash of master to get the new submodule (FATES).  
-
 # Verified Cases
 
-We have checked that the run script and IOP files for the cases below are free of obvious bugs and design flaws when run in E3SM.
+We have checked that the run script and IOP files for the cases below are free of obvious bugs and design flaws when run in E3SM SCM.
 
 ## AEROSOLINDIRECT - Study of Aerosol Indirect Effects in China
 
@@ -294,7 +291,7 @@ Run script name: run_e3sm_scm_TOGAII.csh
 
 **Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  This feature is NOT available in the E3SMv1 release, however it is available in the E3SM master as of January 9, 2019.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run (this feature will be available in a future PR).  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
 
-Please note that the Replay method is currently only compatible with E3SMv1 (support with E3SMv2 coming soon).
+Please note that the Replay method is currently only compatible with E3SMv1 (support with E3SMv2 coming soon).  **This is only compatible with E3SM SCM and NOT DP-SCREAM**
 
 Running the E3SM REPLAY option is a multiple phase process:
 
