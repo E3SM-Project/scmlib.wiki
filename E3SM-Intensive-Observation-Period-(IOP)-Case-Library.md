@@ -59,8 +59,9 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [MPACE-B Mixed-Phase Stratocumulus Intercomparison](#mpace-b---mixed-phase-stratocumulus-intercomparison)
 
-[RICO - Trade-Wind Cumulus](#rico---trade-wind-cumulus)
+[RACORO - Continental Boundary Layer Clouds](#racoro---continental-boundary-layer-clouds)
 
+[RICO - Trade-Wind Cumulus](#rico---trade-wind-cumulus)
 
 [TWP-ICE Tropical Pacific Warm Pool Deep Convection](#twp-ice---tropical-pacific-warm-pool-deep-convection)
 
@@ -71,8 +72,6 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
 [DARWIN - Forcing from tropical western pacific](#darwin---forcing-from-tropical-western-pacific)
-
-[RACORO - Continental Boundary Layer Clouds](#racoro---continental-boundary-layer-clouds)
 
 [SPARTICUS - Cirrus ](#sparticus---cirrus)
 
@@ -198,6 +197,12 @@ Run script name: run_e3sm_scm_MPACE.csh
 
 Run script name: run_e3sm_scm_MPACEB.csh
 
+## RACORO - Continental Boundary Layer Clouds 
+
+**Overview**: The [routine ARM Aerial Facility (AAF) Clouds with Low Liquid Water Depths (CLOWD) Optical Radiative Observations](https://www.arm.gov/research/campaigns/aaf2009racoro) (RACORO, [Vogelmann et al. (2012)](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-11-00189.1)) field campaign was conducted in Oklahoma between January and July of 2009 with the goal of conducting long-term routine flights in the boundary layer liquid water clouds over the DOE ARM SGP site.  This IOP focuses on a 28 day period in May of 2009, which predominately consisted of cumulus convection in the observations.  The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004) ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
+
+Run script name: run_e3sm_scm_RACORO.csh
+
 ## RICO - Trade-wind cumulus 
 
 **Overview**: Rain in Cumulus over the Ocean (RICO) was a field campaign that took place during November 2004 through January 2005 in the trades over western Africa ([Rauber et al. 2007 ](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-88-12-1912)).  The main goal of the campaign was to measure processes related to the formation of rain in shallow cumulus and how precipitation modifies the structure and ensembles of trade wind clouds.  This case uses the same forcing and setup as that used in the RICO LES intercomparison study of [VanZanten et al. (2011) ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2011MS000056).  RICO is a good test of maritime shallow convection, but since its forcing is a composite over many days, it is difficult to compare directly against observations.  
@@ -264,12 +269,6 @@ Should the user want to run a different period it is up to the user to enter the
 11. DARWIN_0607_p3_iopfile_4scam.nc (**Start date**: January 8, 2005; **Duration**: 8 days)  
 
 Run script name: run_e3sm_scm_DARWIN.csh
-
-## RACORO - Continental Boundary Layer Clouds 
-
-**Overview**: The [routine ARM Aerial Facility (AAF) Clouds with Low Liquid Water Depths (CLOWD) Optical Radiative Observations](https://www.arm.gov/research/campaigns/aaf2009racoro) (RACORO, [Vogelmann et al. (2012)](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-11-00189.1)) field campaign was conducted in Oklahoma between January and July of 2009 with the goal of conducting long-term routine flights in the boundary layer liquid water clouds over the DOE ARM SGP site.  This IOP focuses on a 28 day period in May of 2009, which predominately consisted of cumulus convection in the observations.  The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004) ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
-
-Run script name: run_e3sm_scm_RACORO.csh
 
 ## SPARTICUS - Cirrus 
 
