@@ -8,13 +8,6 @@ This page gives a description of all the cases in our library, which can be run 
 
 To obtain scripts for either the E3SM SCM or DP-SCREAM configurations please access the wiki for that configuration (links above).
 
-# Get the Scripts
-
-Each configuration requires different scripts to run.  
-1) Click here for information on how to obtain [scripts to run the E3SM SCM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-E3SM-Single-Column-Model).
-
-2) Click here for information on how to obtain [scripts to run DP-SCREAM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-DP-SCREAM-Configuration).  **NOTE** DP-SCREAM is in beta use mode and all users must email bogenschutz1@llnl.gov to be granted access at this time.
-
 # References
 
 If you use either E3SM SCM or DP-SCREAM in publication or presentation, please cite the appropriate reference:
