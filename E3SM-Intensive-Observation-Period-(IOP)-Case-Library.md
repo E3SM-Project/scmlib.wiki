@@ -87,7 +87,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 **Overview**: These forcings are derived from observations taken as part of the [Study of Aerosol Indirect Effects in China](https://www.arm.gov/research/campaigns/amf2008aerosolindirect) (AEROSOLINDIRECT).  The ARM mobile facility was deployed to study the Yangtze delta region in southeast China, the center of the satellite rainfall retrieval anomaly and also the area where the aerosol optical depth distribution in China is maximal.  This is a 29 day case spanning November 2008.  
 
-Run script name: run_e3sm_scm_AEROSOLINDIRECT.csh
+E3SM SCM run script name: run_e3sm_scm_AEROSOLINDIRECT.csh
 
 ## ARM95 - Deep Cumulus Convection 
 
@@ -95,7 +95,7 @@ Run script name: run_e3sm_scm_AEROSOLINDIRECT.csh
 
 **Verification Notes:** This case is simulated with the expected behavior, with dry periods and segments of vigorous deep convection.
 
-Run script name: run_e3sm_scm_ARM95.csh
+E3SM SCM run script name: run_e3sm_scm_ARM95.csh
 
 ## ARM97 - Deep Cumulus Convection
 
@@ -103,25 +103,25 @@ Run script name: run_e3sm_scm_ARM95.csh
 
 **Verification Notes**: This case is simulated with the expected behavior, with dry periods and segments of vigorous deep convection. 
 
-Run script name: run_e3sm_scm_ARM97.csh
+E3SM SCM run script name: run_e3sm_scm_ARM97.csh
 
 ## ARM GCSS - Diurnal Cycle of Continental Shallow Convection 
 
 **Overview**: This is a case that simulates the development of shallow cumulus convection over land at the ARM SGP site ([Brown et al. 2002](https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1256/003590002320373210)) from 21 June 1997.  This is a good test case of shallow convection that is an unsteady case and more strong forced, compared to the marine shallow convective cases.  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
-Run script name: run_e3sm_scm_ARM_shallow.csh
+E3SM SCM run script name: run_e3sm_scm_ARM_shallow.csh
 
 ## ARM - SGP Continuous Forcing (2004 - 2015)
 
 **Overview**: This case provides continuous forcing from the [ARM Southern Great Plains (SGP)](https://www.arm.gov/capabilities/observatories/sgp) site from January 2004 through December 2015 ([Xie et al. 2004](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045), [Tang et al. 2019](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JD029689)).  It is possible to run this case for the entire 11 year period, but users are encouraged to select a desired subset time period to run on (options provided in the script). 
 
-Run script name: run_e3sm_scm_SGP_continuous.csh
+E3SM SCM run script name: run_e3sm_scm_SGP_continuous.csh
 
 ## BOMEX - Trade Wind Cumulus 
 
 **Overview**: This case is based on the Barbados Oceanographic and Meteorological Experiment (BOMEX) and represents a case of undisturbed trade wind cumulus under steady-state conditions.  The forcing for this case follows that of the LES intercomparison study of [Siebesma et al. (2003)](https://journals.ametsoc.org/doi/full/10.1175/1520-0469%282003%2960%3C1201%3AALESIS%3E2.0.CO%3B2).  The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
-Run script name: run_e3sm_scm_BOMEX.csh
+E3SM SCM run script name: run_e3sm_scm_BOMEX.csh
 
 ## DARWIN - Forcing from tropical western pacific
 
@@ -141,13 +141,13 @@ Should the user want to run a different period it is up to the user to enter the
 10. DARWIN_0607_p2_iopfile_4scam.nc (**Start date**: November 24, 2004; **Duration**: 42 days)
 11. DARWIN_0607_p3_iopfile_4scam.nc (**Start date**: January 8, 2005; **Duration**: 8 days)  
 
-Run script name: run_e3sm_scm_DARWIN.csh
+E3SM SCM run script name: run_e3sm_scm_DARWIN.csh
 
 ## DYCOMS RF01 - Nonprecipitating Marine Stratocumulus 
 
 **Overview**: Research flight 1 of the second Dynamics and Chemistry of Marine Stratocumulus field campaign (hereafter DYCOMS RF01) sampled sampled nonprecipitating marine stratocumlus under a strong inversion.  the forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2005)](https://journals.ametsoc.org/doi/full/10.1175/MWR2930.1). The GCSS set-up for this case was run with no microphysics and this SCM run is configured to replicate that idealization. 
 
-Run script name: run_e3sm_scm_DYCOMSrf01.csh
+E3SM SCM run script name: run_e3sm_scm_DYCOMSrf01.csh
 
 ## DYCOMS RF02 - Drizzling Subtropical Stratocumulus 
 
@@ -155,25 +155,25 @@ Run script name: run_e3sm_scm_DYCOMSrf01.csh
 
 **Verification Notes**: Simulation is initialized with a stratocumulus layer that is maintained once simulation spins up.
 
-Run script name: run_e3sm_scm_DYCOMSrf02.csh
+E3SM SCM run script name: run_e3sm_scm_DYCOMSrf02.csh
 
 ## DYNAMO AMIE - Dynamics of the Madden Julian Oscillation
 
 **Overview** This is a 90 day case from the [Dynamics of the Madden Julian Oscillation](https://www.esrl.noaa.gov/csd/groups/csd3/measurements/dynamo/) (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected as part of the [AMIE-Gan](https://www.arm.gov/research/campaigns/amf2011amie-gan) field campaign. 
 
-Run script name: run_e3sm_scm_DYNAMO_amie.csh
+E3SM SCM run script name: run_e3sm_scm_DYNAMO_amie.csh
 
 ## DYNAMO North Sounding - Dynamics of the Madden Julian Oscillation
 
 **Overview** This is a 90 day case from the [Dynamics of the Madden Julian Oscillation](https://www.esrl.noaa.gov/csd/groups/csd3/measurements/dynamo/) (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected from the north sounding array.  
 
-Run script name: run_e3sm_scm_DYNAMO_northsounding.csh
+E3SM SCM run script name: run_e3sm_scm_DYNAMO_northsounding.csh
 
 ## DYNAMO Revelle - Dynamics of the Madden Julian Oscillation
 
 **Overview** This is a 90 day case from the [Dynamics of the Madden Julian Oscillation](https://www.esrl.noaa.gov/csd/groups/csd3/measurements/dynamo/) (DYNAMO) field campaign which was an IOP over the Indian Ocean to collect data to study the onset of the MJO.  This particular case includes forcing data collected aboard the R/V Roger Revelle operated by the Scripps Institution of Oceanography.  
 
-Run script name: run_e3sm_scm_DYNAMO_revelle.csh
+E3SM SCM run script name: run_e3sm_scm_DYNAMO_revelle.csh
 
 ## GATE - Tropical Atlantic Deep Convection
 
@@ -181,31 +181,31 @@ Run script name: run_e3sm_scm_DYNAMO_revelle.csh
 
 **Verification Notes**: This case is simulated with the expected behavior.
 
-Run script name: run_e3sm_scm_GATEIII.csh
+E3SM SCM run script name: run_e3sm_scm_GATEIII.csh
 
 ## GOAMAZON - Green Ocean Amazon
 
 **Overview** This is a 23 month case from the Observations and Modeling of the [Green Ocean Amazon](https://www.arm.gov/research/campaigns/amf2014goamazon) (GOAMAZON) field campaign ([Martin et al. 2017](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-15-00221.1) ,[Tang et al. 2016](https://www.atmos-chem-phys.net/16/14249/2016/)).  Observations and forcing are derived from the ARM Mobile Facility, which was located downwind of the city of Manaus, Brazil near Manacapuru from January 2014 to November 2015.  The site was situated so that it experienced the extremes of (i) a pristine atmosphere when the Manaus pollution plume meandered and (ii) heavy pollution and the interactions of that pollution with the natural environment when the plume regularly intersected the site. 
 
-Run script name: run_e3sm_scm_GOAMAZON.csh 
+E3SM SCM run script name: run_e3sm_scm_GOAMAZON.csh 
 
 ## ISDAC - Indirect and semi-direct aerosol campaign 
 
 **Overview**: The [Indirect and semi-direct aerosol campaign](https://www.arm.gov/research/campaigns/aaf2008isdac) is an intensive cloud and aerosol IOP conducted at ARM's North Slope of Alaska (NSA) locale for three weeks in April 2008.  This is a 29 day case. 
 
-Run script name: run_e3sm_scm_ISDAC.csh 
+E3SM SCM run script name: run_e3sm_scm_ISDAC.csh 
 
 ## MC3E - Mid-latitude Continental Convective Clouds Experiment 
 
 **Overview**: The [Midlatitude Continental Convective Clouds Experiment](https://pmm.nasa.gov/science/ground-validation/mid-latitude-continental-convective-clouds-experiment-mc3e) took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility ([Xie et al. 2014](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JD022011)).  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation. 
 
-Run script name: run_e3sm_scm_MC3E.csh 
+E3SM SCM run script name: run_e3sm_scm_MC3E.csh 
 
 ## MPACE - Mixed-Phase Arctic Cloud Experiment
 
 **Overview**: [The Mixed-Phase Arctic Cloud Experiment](https://www.arm.gov/research/campaigns/nsa2004arcticcld) (MPACE, [Verlinde et al. 2007](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-88-2-205), [Xie et al. 2006](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2005JD006950)) sampled clouds over open ocean near Barrow, AK with the goal to collect observations to advance the understanding of the dynamics and microphysical processes in mixed-phase clouds.  This case contains forcing for the entire IOP period.
 
-Run script name: run_e3sm_scm_MPACE.csh  
+E3SM SCM run script name: run_e3sm_scm_MPACE.csh  
 
 ## MPACE-B - Mixed-Phase Stratocumulus Intercomparison 
 
@@ -213,13 +213,13 @@ Run script name: run_e3sm_scm_MPACE.csh
 
 **Verification Notes**: The model simulates solid cloud cover for the duration of the run, with contributions from both cloud liquid and cloud ice
 
-Run script name: run_e3sm_scm_MPACEB.csh
+E3SM SCM run script name: run_e3sm_scm_MPACEB.csh
 
 ## RACORO - Continental Boundary Layer Clouds 
 
 **Overview**: The [routine ARM Aerial Facility (AAF) Clouds with Low Liquid Water Depths (CLOWD) Optical Radiative Observations](https://www.arm.gov/research/campaigns/aaf2009racoro) (RACORO, [Vogelmann et al. (2012)](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-11-00189.1)) field campaign was conducted in Oklahoma between January and July of 2009 with the goal of conducting long-term routine flights in the boundary layer liquid water clouds over the DOE ARM SGP site.  This IOP focuses on a 28 day period in May of 2009, which predominately consisted of cumulus convection in the observations.  The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004) ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
 
-Run script name: run_e3sm_scm_RACORO.csh
+E3SM SCM run script name: run_e3sm_scm_RACORO.csh
 
 ## RICO - Trade-wind cumulus 
 
@@ -227,7 +227,7 @@ Run script name: run_e3sm_scm_RACORO.csh
 
 **Verification Notes**: After and initial spin-up period, the model simulates shallow clouds that are representative of a trade-wind cumulus regime.  However, the clouds are simulated with an oscillatory behavior which as been identified as a behavior by Xue et al. (2017, submitted) due to the interactions between CLUBB and the microphysics. 
 
-Run script name: run_e3sm_scm_RICO.csh
+E3SM SCM run script name: run_e3sm_scm_RICO.csh
 
 ## TWP-ICE - Tropical Pacific Warm Pool Deep Convection 
 
@@ -235,7 +235,7 @@ Run script name: run_e3sm_scm_RICO.csh
 
 **Verification Notes**: This case is simulated with the expected behavior.
 
-Run script name: run_e3sm_scm_TWP06.csh
+E3SM SCM run script name: run_e3sm_scm_TWP06.csh
 
 # Unverified Cases 
 
@@ -260,19 +260,19 @@ Note that there are 11 other forcing files available but it is up to the user to
 11. SGP0211_iopfile_4scam.nc (**Start date**: November 6, 2002; **Duration**: 20 days)
 12. SGP0305_iopfile_4scam.nc (**Start date**: May 1, 2003; **Duration**: 30 days)
 
-Run script name: run_e3sm_scm_SGP.csh
+E3SM SCM run script name: run_e3sm_scm_SGP.csh
 
 ## ATEX - Trade Wind Cumuli Under a Strong Inversion
 
 **Overview**: This case is based on the Atlantic Trade Wind Experiment (ATEX) that took place in February 1969 in the Atlantic northeast trade wind region.  The forcing for this case follows that of the LES intercomparison study of [Stevens et al. (2001) ](https://journals.ametsoc.org/doi/abs/10.1175/1520-0469%282001%29058%3C1870%3ASOTWCU%3E2.0.CO%3B2) and represents a case of cumulus under broken stratocumulus.
 
-Run script name: run_e3sm_scm_ATEX.csh
+E3SM SCM run script name: run_e3sm_scm_ATEX.csh
 
 ## SPARTICUS - Cirrus 
 
 **Overview**: This case is based on the [Small Particles in Cirrus Clouds](https://www.arm.gov/research/campaigns/aaf2009sparticus) (SPARTICUS) field campaign, which took place at the ARM Climate Research Facility from December 2009 through June 2010.  The IOP forcing for this case begins on April 1, 2010 and is 30 days in duration. The forcing was created from the NOAA Rapid Update Cycle (RUC) analyses that were constrained by the ARM surface observations through a variational analysis approach described in [Xie et al. (2004)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2003JD004045).
 
-Run script name: run_e3sm_scm_SPARTICUS.csh
+E3SM SCM run script name: run_e3sm_scm_SPARTICUS.csh
 
 ## TOGA-COARE - Tropical Pacific Warm Pool Deep Convection 
 
@@ -280,7 +280,7 @@ Run script name: run_e3sm_scm_SPARTICUS.csh
 
 NOTE, case is currently broken.  Please do not run at the moment (fix coming).
 
-Run script name: run_e3sm_scm_TOGAII.csh
+E3SM SCM run script name: run_e3sm_scm_TOGAII.csh
 
 # E3SM Replay Mode
 
@@ -302,7 +302,7 @@ Conversion script name: E3SM_REPLAY_rename_limitedarea.csh
 
 3. Run the E3SM SCM with your forcing file.  You should be using the same E3SM code tag in which you generated the forcing file from.  Please use the E3SM SCM Replay script below and fill out all the required information in the USER DEFINED settings.  After you build the model, you should verify that your namelist settings from your global run and SCM run are as close as possible (compare the atm_in files from the two runs).  If there are significant differences, then change your namelist in your SCM REPLAY script and compile and run again.  
 
-Run script name: run_e3sm_scm_REPLAY.csh
+E3SM SCM run script name: run_e3sm_scm_REPLAY.csh
 
 TIPS: If this is your first time running the REPLAY option it is STRONGLY advised that you test out a short simulation first.  For example, run E3SM for a day or two with your output and make sure this runs in the SCM.  
 
