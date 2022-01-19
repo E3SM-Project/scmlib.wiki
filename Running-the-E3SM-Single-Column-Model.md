@@ -2,7 +2,7 @@
 
 To obtain scripts to run the E3SM SCM please clone The E3SM-Project/scmlib repo.  Simply select your desired case and modify the required input in the header (relating to the machine you are using and output paths etc.).
 
-**HINT**
+**Hint:** If you know you will be running several cases you may simply edit the run_e3sm_scm_TEMPLATE.csh script then execute the generate_scmscripts.csh script.  All your directory path and user specific information will then propagate to all the scripts.
 
 # Input Data
 
