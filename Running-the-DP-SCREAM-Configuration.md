@@ -2,7 +2,7 @@
 
 To obtain scripts to run DP-SCREAM please contact bogenschutz1@llnl.gov.  Please understand that DP-SCREAM is currently in beta testing mode and access is required from Peter Bogenschutz at this time.  We anticipate an official release to the community around Spring 2022, during which this page will be updated.
 
-# Configuration
+# Domain Size and Resolution Settings
 
 All DP-SCREAM scripts are configured to run with grid spacing of 3.3 km in the horizontal (to match the global SCREAM model), with a domain size that was deemed appropriate for that case.  Cases that simulate boundary layer clouds (for instance) are generally run with a domain size of 50 km x 50 km, while cases that involve deep convection are typically set up to run with a domain size of 200 km x 200 km.  
 
