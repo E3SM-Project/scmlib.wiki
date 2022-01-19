@@ -4,7 +4,7 @@ This page describes the Intensive Observation Period (IOP) Cases that can be run
 1) The E3SM Single Column Model (SCM)
 2) The Double Periodic configuration of SCREAM (DP-SCREAM) cloud resolving model
 
-This page gives a description of all the cases in our library. 
+This page gives a description of all the cases in our library, which can be run in either of the above configurations.
 
 # Reference
 
