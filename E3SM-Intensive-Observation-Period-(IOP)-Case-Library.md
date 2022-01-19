@@ -4,7 +4,13 @@ This page describes the Intensive Observation Period (IOP) Cases that can be run
 1) [The E3SM Single Column Model (SCM)](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Single-Column-Model-Home)
 2) The Double Periodic configuration of SCREAM (DP-SCREAM) cloud resolving model
 
-This page gives a description of all the cases in our library, which can be run in either of the above configurations.  Each configuration requires different scripts to run.  Click here for information on how to obtain [scripts to run the E3SM SCM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-E3SM-Single-Column-Model).
+This page gives a description of all the cases in our library, which can be run in either of the above configurations.  
+
+# Get the Scripts
+
+Each configuration requires different scripts to run.  Click here for information on how to obtain [scripts to run the E3SM SCM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-E3SM-Single-Column-Model).
+
+Scripts to run the DP-SCREAM configuration are forthcoming.
 
 # Reference
 
@@ -77,11 +83,7 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 The goal of this page is to serve as a reference for running the E3SM SCM, in addition to serving as the library for the SCM cases. For each case below, a brief orientation to the case is given along with a description of why you may want to use it.  Links are then provided to an IOP file containing the input data needed to run the case along with a sample run script which configures, compiles, and runs that case.  For select verified cases, output from the simulations we did which convinced us the simulation was performed correctly are also included for use as a sanity check that your implementation is performing as intended. 
 
-**NOTE** that the SCM only works in versions of E3SM branched from master after May 11, 2017 (commit: 43c24616cf3ce0d44d680ab816f0ad5e37e4ec67).  If not using E3SM git hooks, issue a 'git submodule update --init' when you update to the latest hash of master to get the new submodule (FATES). 
-
-# Get the Scripts
-
-To get the scripts, please clone the E3SM-Project/scmlib repo and select your desired case.  
+**NOTE** that the SCM only works in versions of E3SM branched from master after May 11, 2017 (commit: 43c24616cf3ce0d44d680ab816f0ad5e37e4ec67).  If not using E3SM git hooks, issue a 'git submodule update --init' when you update to the latest hash of master to get the new submodule (FATES).  
 
 # Verified Cases
 
