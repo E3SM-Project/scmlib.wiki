@@ -4,7 +4,7 @@ To obtain scripts to run the E3SM SCM please:
 1) clone The E3SM-Project/scmlib repo.  
 2) Find the SCM scripts in the top level directory named E3SM_SCM_scripts.
 
-Simply select your desired case and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).
+Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library) and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).
 
 **Hint:** If you know you will be running several cases you may simply edit the run_e3sm_scm_TEMPLATE.csh script then execute the generate_scmscripts.csh script.  All your directory path and user specific information will then propagate to all the scripts.
 
