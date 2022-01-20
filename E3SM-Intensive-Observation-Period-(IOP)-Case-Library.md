@@ -282,7 +282,8 @@ Note that there are 11 other forcing files available but it is up to the user to
 
 ## GATEIDEAL - Atlantic Deep Convection
 
-**Case description coming soon**
+This case represents an idealized version of the 20 day traditional GATE case.  This is a 24 hours simulation that uses steady state time averaged large scale forcing from the GATEIII observed period.  Radiation tendencies are prescribed in this case.  Due to the relatively short duration of this case it is ideal for performing high resolution cloud resolving model studies.  This case has been used, and is documented in, [Khairoutdinov et al. (2009)](https://agupubs.onlinelibrary.wiley.com/doi/10.3894/JAMES.2009.1.15), [Xu et al. (1992)](https://journals.ametsoc.org/view/journals/atsc/49/24/1520-0469_1992_049_2402_tmboce_2_0_co_2.xml), and [Fu et al. (1995)](https://journals.ametsoc.org/view/journals/atsc/52/9/1520-0469_1995_052_1310_ioraci_2_0_co_2.xml).
+  
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_GATEIDEAL.csh
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_GATEIDEAL.csh
 
