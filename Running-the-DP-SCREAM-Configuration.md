@@ -1,8 +1,8 @@
 # Scripts
 
-To obtain scripts to run the E3SM SCM please:
+To obtain scripts to run the DP-SCREAM please:
 1) clone The E3SM-Project/scmlib repo.  
-2) Find the SCM scripts in the top level directory named DP_SCREAM_scripts.
+2) Find the DP-SCREAM scripts in the top level directory named DP_SCREAM_scripts.
 
 Simply select your desired case and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).
 
