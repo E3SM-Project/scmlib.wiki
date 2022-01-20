@@ -4,7 +4,7 @@ To obtain scripts to run the DP-SCREAM please:
 1) clone The E3SM-Project/scmlib repo.  
 2) Find the DP-SCREAM scripts in the top level directory named DP_SCREAM_scripts.
 
-Simply select your desired case and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).
+Simply select your desired case and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).  All cases should then run out of the box.
 
 **Please understand that DP-SCREAM is currently in beta testing mode and access is required from Peter Bogenschutz at this time**.  We anticipate an official release to the community around Spring 2022, during which this page will be updated.
 
