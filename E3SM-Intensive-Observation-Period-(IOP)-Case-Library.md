@@ -296,7 +296,7 @@ Note that there are 11 other forcing files available but it is up to the user to
 
 **Case description coming soon**
 * E3SM SCM run script name: Case exclusive to DP-SCREAM
-* DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_LBA.csh
+* DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_RCE.csh
 
 ## SPARTICUS - Cirrus 
 
