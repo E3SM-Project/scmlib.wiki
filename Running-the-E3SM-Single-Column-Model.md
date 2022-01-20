@@ -8,10 +8,6 @@ Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3
 
 **Hint:** If you know you will be running several cases you may simply edit the run_e3sm_scm_TEMPLATE.csh script then execute the generate_scmscripts.csh script.  All your directory path and user specific information will then propagate to all the scripts.
 
-# Input Data
-
-All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the E3SM SCM out-of-the-box on any machine E3SM is commonly run on.
-
 # Code
 
 You should be running with one of the following three options:
@@ -20,6 +16,10 @@ You should be running with one of the following three options:
 3) E3SM v2 official release code
 
 The scripts are only supported for these three options.  If running an older master code version (say a development code in between v1 and v2), then the scripts may not work as designed and there will be some work on your end to get them running. 
+
+# Input Data
+
+All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the E3SM SCM out-of-the-box on any machine E3SM is commonly run on.
 
 # Add a Case
 
