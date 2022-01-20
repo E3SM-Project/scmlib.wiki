@@ -294,7 +294,8 @@ Note that there are 11 other forcing files available but it is up to the user to
 
 ## RCE - Radiative Convective Equilibrium
 
-**Case description coming soon**
+Radiative convective equilibrium (RCE) describes a balance between the cooling of the atmosphere by radiation and the heating through latent heat release and surface fluxes.  RCE has long been used as a simple framework for investigating the behavior of moist convection and studying convective organization ([Held et al. 1993](https://journals.ametsoc.org/view/journals/atsc/50/23/1520-0469_1993_050_3909_rcewet_2_0_co_2.xml)).
+
 * E3SM SCM run script name: Case exclusive to DP-SCREAM
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_RCE.csh
 
