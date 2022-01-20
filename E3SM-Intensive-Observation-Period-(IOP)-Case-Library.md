@@ -283,16 +283,19 @@ Note that there are 11 other forcing files available but it is up to the user to
 ## GATEIDEAL - Atlantic Deep Convection
 
 **Case description coming soon**
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_GATEIDEAL.csh
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_GATEIDEAL.csh
 
 ## LBA - Transition From Shallow to Deep Convection
 
 **Case description coming soon**
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_LBA.csh
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_LBA.csh
 
 ## RCE - Radiative Convective Equilibrium
 
 **Case description coming soon**
+* E3SM SCM run script name: Case exclusive to DP-SCREAM
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_LBA.csh
 
 ## SPARTICUS - Cirrus 
