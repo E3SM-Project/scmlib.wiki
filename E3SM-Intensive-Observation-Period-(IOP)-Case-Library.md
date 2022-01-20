@@ -46,6 +46,8 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [GATE - Tropical Atlantic Deep Convection](#gate---tropical-atlantic-deep-convection)
 
+[GATEIDEAL - Tropical Atlantic Deep Convection](#gateideal---tropical-atlantic-deep-convection)
+
 [GOAMAZON - Green Ocean Amazon](#goamazon---green-ocean-amazon)
 
 [ISDAC - Indirect and semi-direct aerosol campaign](#isdac---indirect-and-semi-direct-aerosol-campaign)
@@ -58,6 +60,8 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [RACORO - Continental Boundary Layer Clouds](#racoro---continental-boundary-layer-clouds)
 
+[RCE - Radiative Convective Equilibrium](#rce---radiative-convective-equilibrium)
+
 [RICO - Trade-Wind Cumulus](#rico---trade-wind-cumulus)
 
 [TWP-ICE Tropical Pacific Warm Pool Deep Convection](#twp-ice---tropical-pacific-warm-pool-deep-convection)
@@ -68,11 +72,7 @@ DP-SCREAM: Bogenschutz et al. (2022) (in preparation)
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
 
-[GATEIDEAL - Tropical Atlantic Deep Convection](#gateideal---tropical-atlantic-deep-convection)
-
 [LBA - Transition from Shallow to Deep Convection](#lba---transition-from-shallow-to-deep-convection)
-
-[RCE - Radiative Convective Equilibrium](#rce---radiative-convective-equilibrium)
 
 [SPARTICUS - Cirrus ](#sparticus---cirrus)
 
@@ -191,6 +191,13 @@ Should the user want to run a different period it is up to the user to enter the
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_GATEIII.csh
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_GATEIII.csh
 
+## GATEIDEAL - Atlantic Deep Convection
+
+This case represents an idealized version of the 20 day traditional GATE case.  This is a 24 hours simulation that uses steady state time averaged large scale forcing from the GATEIII observed period.  Radiation tendencies are prescribed in this case.  Due to the relatively short duration of this case it is ideal for performing high resolution cloud resolving model studies.  This case has been used, and is documented in, [Khairoutdinov et al. (2009)](https://agupubs.onlinelibrary.wiley.com/doi/10.3894/JAMES.2009.1.15), [Xu et al. (1992)](https://journals.ametsoc.org/view/journals/atsc/49/24/1520-0469_1992_049_2402_tmboce_2_0_co_2.xml), and [Fu et al. (1995)](https://journals.ametsoc.org/view/journals/atsc/52/9/1520-0469_1995_052_1310_ioraci_2_0_co_2.xml).
+  
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_GATEIDEAL.csh
+* DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_GATEIDEAL.csh
+
 ## GOAMAZON - Green Ocean Amazon
 
 **Overview** This is a 23 month case from the Observations and Modeling of the [Green Ocean Amazon](https://www.arm.gov/research/campaigns/amf2014goamazon) (GOAMAZON) field campaign ([Martin et al. 2017](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-15-00221.1) ,[Tang et al. 2016](https://www.atmos-chem-phys.net/16/14249/2016/)).  Observations and forcing are derived from the ARM Mobile Facility, which was located downwind of the city of Manaus, Brazil near Manacapuru from January 2014 to November 2015.  The site was situated so that it experienced the extremes of (i) a pristine atmosphere when the Manaus pollution plume meandered and (ii) heavy pollution and the interactions of that pollution with the natural environment when the plume regularly intersected the site. 
@@ -232,6 +239,13 @@ Should the user want to run a different period it is up to the user to enter the
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_RACORO.csh
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_RACORO.csh
+
+## RCE - Radiative Convective Equilibrium
+
+Radiative convective equilibrium (RCE) describes a balance between the cooling of the atmosphere by radiation and the heating through latent heat release and surface fluxes.  RCE has long been used as a simple framework for investigating the behavior of moist convection and studying convective organization ([Held et al. 1993](https://journals.ametsoc.org/view/journals/atsc/50/23/1520-0469_1993_050_3909_rcewet_2_0_co_2.xml)).
+
+* E3SM SCM run script name: Case exclusive to DP-SCREAM
+* DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_RCE.csh
 
 ## RICO - Trade-wind cumulus 
 
@@ -280,26 +294,12 @@ Note that there are 11 other forcing files available but it is up to the user to
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_ATEX.csh
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_ATEX.csh
 
-## GATEIDEAL - Atlantic Deep Convection
-
-This case represents an idealized version of the 20 day traditional GATE case.  This is a 24 hours simulation that uses steady state time averaged large scale forcing from the GATEIII observed period.  Radiation tendencies are prescribed in this case.  Due to the relatively short duration of this case it is ideal for performing high resolution cloud resolving model studies.  This case has been used, and is documented in, [Khairoutdinov et al. (2009)](https://agupubs.onlinelibrary.wiley.com/doi/10.3894/JAMES.2009.1.15), [Xu et al. (1992)](https://journals.ametsoc.org/view/journals/atsc/49/24/1520-0469_1992_049_2402_tmboce_2_0_co_2.xml), and [Fu et al. (1995)](https://journals.ametsoc.org/view/journals/atsc/52/9/1520-0469_1995_052_1310_ioraci_2_0_co_2.xml).
-  
-* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_GATEIDEAL.csh
-* DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_GATEIDEAL.csh
-
 ## LBA - Transition From Shallow to Deep Convection
 
 This six hour case represents an idealized simulaiton of the shallow-to-deep cumulus convection transition.  The simulated case is based on idealization of observations made during the Large-Scale Biosphere-Atmosphere (LBA) experiment in Amazonia, Brazil during the boreal winter of 1999.  This cases follows the setup from that documented in [Khairoutdinov et al. (2006)](https://journals.ametsoc.org/view/journals/atsc/63/12/jas3810.1.xml?tab_body=fulltext-display).
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_LBA.csh
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_LBA.csh
-
-## RCE - Radiative Convective Equilibrium
-
-Radiative convective equilibrium (RCE) describes a balance between the cooling of the atmosphere by radiation and the heating through latent heat release and surface fluxes.  RCE has long been used as a simple framework for investigating the behavior of moist convection and studying convective organization ([Held et al. 1993](https://journals.ametsoc.org/view/journals/atsc/50/23/1520-0469_1993_050_3909_rcewet_2_0_co_2.xml)).
-
-* E3SM SCM run script name: Case exclusive to DP-SCREAM
-* DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_RCE.csh
 
 ## SPARTICUS - Cirrus 
 
