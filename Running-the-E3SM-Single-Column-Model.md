@@ -10,7 +10,7 @@ Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3
 
 # Input Data
 
-All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the E3SM SCM out-of-the-box regardless of machine used.
+All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the E3SM SCM out-of-the-box on any machine E3SM is commonly run on.
 
 # Code
 
