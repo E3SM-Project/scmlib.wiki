@@ -20,4 +20,4 @@ Note, however, that DP-SCREAM gives you the freedom to run with whatever domain 
 
 # Input Data
 
-All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the DP-SCREAM out-of-the-box regardless of machine used.
+All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the DP-SCREAM out-of-the-box on any machine E3SM/SCREAM is commonly run on.
