@@ -289,7 +289,7 @@ This case represents an idealized version of the 20 day traditional GATE case.  
 
 ## LBA - Transition From Shallow to Deep Convection
 
-This six hour case represents an idealized simulaiton of the shallow-to-deep cumulus convection transition.  The simulated case is based on idealization of observations made during the Large-Scale Biosphere-Atmosphere (LBA) experiment in Amazonia, Brazil during the boreal winter of 1999.  This cases follows the setup from that documented in Khairoutdinov et al. (2006)[https://journals.ametsoc.org/view/journals/atsc/63/12/jas3810.1.xml?tab_body=fulltext-display].
+This six hour case represents an idealized simulaiton of the shallow-to-deep cumulus convection transition.  The simulated case is based on idealization of observations made during the Large-Scale Biosphere-Atmosphere (LBA) experiment in Amazonia, Brazil during the boreal winter of 1999.  This cases follows the setup from that documented in [Khairoutdinov et al. (2006)](https://journals.ametsoc.org/view/journals/atsc/63/12/jas3810.1.xml?tab_body=fulltext-display).
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_LBA.csh
 * DP-SCREAM run script name: DP_SCREAM_scripts/run_dp_scream_LBA.csh
