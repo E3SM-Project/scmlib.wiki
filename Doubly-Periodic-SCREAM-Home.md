@@ -4,8 +4,8 @@ Welcome to the Doubly Periodic SCREAM (DP-SCREAM) configuration!  This page shou
 
 Reference: Bogenschutz et al. 2022 (in preparation)
 
-Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library)
-
 Access to: [Scripts and Instructions for running DP-SCREAM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-DP-SCREAM-Configuration)
+
+Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library)
 
 Access to: DP-SCREAM Diagnostics (coming soon!)
