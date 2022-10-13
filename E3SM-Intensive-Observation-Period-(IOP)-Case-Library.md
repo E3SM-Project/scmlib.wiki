@@ -319,9 +319,9 @@ This six hour case represents an idealized simulaiton of the shallow-to-deep cum
 
 ## REPLAY - Replay a column from an E3SM run
 
-**Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  This feature is NOT available in the E3SMv1 release, however it is available in the E3SM master as of January 9, 2019.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run (this feature will be available in a future PR).  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
+**Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run.  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
 
-Please note that the Replay method is currently only compatible with E3SMv1 (support with E3SMv2 coming soon).  **This is only compatible with E3SM SCM and NOT DP-SCREAM**
+Please note that the Replay method is currently only compatible with E3SMv1 (support with E3SMv2 pending).  **This is only compatible with E3SM SCM and NOT DP-SCREAM**
 
 Running the E3SM REPLAY option is a multiple phase process:
 
