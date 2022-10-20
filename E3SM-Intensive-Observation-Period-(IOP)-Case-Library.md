@@ -335,7 +335,7 @@ NOTE: It is advisable to NOT add any additional data to fincl2 in your namelist 
 
 Conversion script name: E3SM_SCM_scripts/E3SM_REPLAY_rename_limitedarea.csh
 
-3. Run the E3SM SCM with your forcing file.  You should be using the same E3SM code tag in which you generated the forcing file from.  Please use the E3SM SCM Replay script below and fill out all the required information in the USER DEFINED settings.  After you build the model, you should verify that your namelist settings from your global run and SCM run are as close as possible (compare the atm_in files from the two runs).  If there are significant differences, then change your namelist in your SCM REPLAY script and compile and run again.  
+3. Run the E3SM SCM with your forcing file (this will be the *h1* file produced in step 1... or the file produced in step 2 if you had to rename the forcing fields).  You should be using the same E3SM code tag in which you generated the forcing file from.  Please use the E3SM SCM Replay script below and fill out all the required information in the USER DEFINED settings.  After you build the model, you should verify that your namelist settings from your global run and SCM run are as close as possible (compare the atm_in files from the two runs).  If there are significant differences, then change your namelist in your SCM REPLAY script and compile and run again.  
 
 E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_REPLAY.csh
 
