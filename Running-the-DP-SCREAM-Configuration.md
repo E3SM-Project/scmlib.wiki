@@ -6,8 +6,6 @@ To obtain scripts to run the DP-SCREAM please:
 
 Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library) and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).  All cases should then run out of the box on any machine E3SM can run on.
 
-**Please understand that DP-SCREAM is currently in early release mode and access is required from Peter Bogenschutz at this time**.  We anticipate an official unrestricted release to the community Fall 2022, during which this page will be updated.
-
 # Code
 
 You should be running with the most up-to-date version of SCREAM master.  Support for older versions of the SCREAM code base is not provided at this time.
