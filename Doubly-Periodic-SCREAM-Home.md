@@ -6,4 +6,4 @@ Access to: [Scripts and Instructions for running DP-SCREAM](https://github.com/E
 
 Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library)
 
-Access to: DP-SCREAM Diagnostics (coming soon-ish!)
+Access to: [DP-SCREAM Diagnostics ](https://github.com/E3SM-Project/scmlib/wiki/DP-SCREAM-Diagnostics)
