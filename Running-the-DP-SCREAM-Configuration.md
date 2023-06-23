@@ -4,7 +4,7 @@ To obtain scripts to run the DP-SCREAM please:
 1) clone The E3SM-Project/scmlib repo.  
 2) Find the DP-SCREAM scripts in the top level directory named DP_SCREAM_scripts.
 
-Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library) and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).  All cases should then run out of the box on any machine E3SM can run on.
+Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library) and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).  All cases should then run out-of-the-box on any machine E3SM can run on.
 
 # Code
 
