@@ -14,7 +14,7 @@ If you use either E3SM SCM or DP-SCREAM in publication or presentation, please c
 
 E3SM SCM: [Bogenschutz et al. 2020](https://gmd.copernicus.org/articles/13/4443/2020/gmd-13-4443-2020.html)
 
-DP-SCREAM: Bogenschutz et al. (2023) (accepted; JAMES)
+DP-SCREAM: [Bogenschutz et al. (2023)] (http://doi.org/10.1029/2022MS003466)
 
 # Directory of Cases
 
