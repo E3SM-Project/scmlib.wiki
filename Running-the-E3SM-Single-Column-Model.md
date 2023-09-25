@@ -17,6 +17,8 @@ You should be running with one of the following three options:
 
 The scripts are only supported for these three options.  If running an older master code version (say a development code in between v1 and v2), then the scripts may not work as designed and there will be some work on your end to get them running. 
 
+*NOTE* As of 09/25/2023 we have identified that the SCM scripts are currently NOT compatible with E3SM master.  Until this issue is resolved we suggest running SCM with E3SMv2 (with maint-2.1 branch).  
+
 # Input Data
 
 All required input data is pre-installed on supported (or commonly run) E3SM machines in addition to the E3SM input data server.  Therefore, you should be able to run the E3SM SCM out-of-the-box on any machine E3SM is commonly run on.
