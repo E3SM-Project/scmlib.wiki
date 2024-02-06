@@ -321,13 +321,15 @@ This six hour case represents an idealized simulaiton of the shallow-to-deep cum
 
 **Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run.  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
 
-***IMPORTANT*** Please note that the Replay method is currently only available using preqx version of HOMME and np4 (i.e. E3SMv1 settings).  You CAN use the latest E3SM master code to generate your forcing but you need to configure your run with CAM_TARGET="preqx" and run with np4 (i.e. ne30_ne30 resolution as opposed to ne30pg2_ne30pg2).  
-
+***IMPORTANT*** Please note that the Replay method is currently only available using preqx version of HOMME and np4 (i.e. E3SMv1 settings).  You CAN use the latest E3SM master code to generate your forcing but you need to configure your run with CAM_TARGET="preqx" and run with np4 (i.e. ne30_ne30 resolution as opposed to ne30pg2_ne30pg2).  **Update:** As of Feb 5, 2024 it appears that preqx dycore no long runs.  Thus, it is encouraged you use maintv2 branch.  The modernization of the replay method is currently being investigated.
+****
 REPLAY mode is only compatible with E3SM SCM and NOT DP-SCREAM
 
 Running the E3SM REPLAY option is a multiple phase process:
 
 1. You need to generate the forcing from an E3SM simulation.  To do this, configure your E3SM simulation with the directive "-e3smreplay" (older versions of the code used the "-camiop" directive).  By default, this will generate forcing data at EVERY E3SM time step and for the entire globe and place that data in the *h1* history tape.  This can add up to lots of data very quickly.  Therefore, if there is a particular region of the globe you are interested in, it is strongly advised that you produce forcing for a subset of the globe with the "fincl2lonlat" namelist option.  You can find documentation on this namelist variable in the components/cam/bld/namelist_files/namelist_definition.xml file.  Also note that you need to run with preqx version of HOMME and np4 (see the section above).
+
+Tip: make sure add "append" when configuring with e3smreplay (i.e. ./xmlchange --id CAM_CONFIG_OPTS --append --val=’-e3smreplay’), else you may overwrite all E3SM default physics packages.
 
 NOTE: It is advisable to NOT add any additional data to fincl2 in your namelist and make sure you are writing at the frequency you want write at.  Set nhtfrq(2) = 1 to output every E3SM timestep (though you don't have to).  Also, it is advised to set mfilt(2) to a large number to ensure all your forcing is in one file (else, they will have to be stitched together manually post-run).
 
