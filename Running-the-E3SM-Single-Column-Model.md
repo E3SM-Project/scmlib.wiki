@@ -17,7 +17,7 @@ You should be running with one of the following three options:
 
 The scripts are only supported for these three options.  If running an older master code version (say a development code in between v1 and v2), then the scripts may not work as designed and there will be some work on your end to get them running. 
 
-**IMPORTANT NOTE** As of 09/25/2023 we have identified that the SCM scripts are currently NOT compatible with E3SM master.  Until this issue is resolved we suggest running SCM with E3SMv2 (with [maint-2.1 branch](https://e3sm.org/model/running-e3sm/e3sm-quick-start/)).  
+**IMPORTANT UPDATE 02/07/2024** We have identified that the SCM scripts are currently NOT compatible with E3SM master.  We are currently working on updates that will get the SCM functional with master (and hence E3SMv3).  This page (and scripts) will be updated once the pull request has been pushed to E3SM master.  Until this issue is resolved we suggest running SCM with E3SMv2 (with [maint-2.1 branch](https://e3sm.org/model/running-e3sm/e3sm-quick-start/)).  
 
 # Input Data
 
