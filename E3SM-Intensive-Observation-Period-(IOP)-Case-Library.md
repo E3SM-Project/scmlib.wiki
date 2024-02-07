@@ -321,7 +321,7 @@ This six hour case represents an idealized simulaiton of the shallow-to-deep cum
 
 **Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run.  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
 
-***IMPORTANT*** Please note that the Replay method is currently only available using preqx version of HOMME and np4 (i.e. E3SMv1 settings).  You CAN use the latest E3SM master code to generate your forcing but you need to configure your run with CAM_TARGET="preqx" and run with np4 (i.e. ne30_ne30 resolution as opposed to ne30pg2_ne30pg2).  **Update:** As of Feb 5, 2024 it appears that preqx dycore no long runs.  Thus, it is encouraged you use maint-2.0 or maint-2.1 branch.  The modernization of the replay method is currently being investigated.
+***02/07/2024*** The Replay method is currently not functional on E3SM master, nor as it been since E3SMv1.  If you wish to run Replay then you must use maint-1.2 branch.  We are currently working to make Replay functional once again on master.  This page and instructions will be updated once these updates have been pushed to E3SM master.  Thank your for your patience.  
 ****
 REPLAY mode is only compatible with E3SM SCM and NOT DP-SCREAM
 
