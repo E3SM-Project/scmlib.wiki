@@ -8,4 +8,4 @@ Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/
 
 Access to: [DP-SCREAM Diagnostics ](https://github.com/E3SM-Project/scmlib/wiki/DP-SCREAM-Diagnostics)
 
-**June 13, 2024 Update**: Currently DP-SCREAM only runs in the F90 code base.  We are currently validating DP-SCREAM in the c++ code base (often referred to as DPxx) and will be open to beta users shortly.  If you are interesting in becoming a beta user please contact Peter Bogenschutz.
+**June 13, 2024 Update**: Currently DP-SCREAM only runs in the F90 code base.  We are currently validating DP-SCREAM in the C++ code base (often referred to as DPxx) and will be open to beta users shortly.  If you are interesting in becoming a beta user please contact Peter Bogenschutz.
