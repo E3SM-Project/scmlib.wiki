@@ -319,18 +319,14 @@ This six hour case represents an idealized simulaiton of the shallow-to-deep cum
 
 ## REPLAY - Replay a column from an E3SM run
 
-**Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run.  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications.
+**Overview** This functionality provides the ability to Replay a column from a full E3SM simulation.  NOTE that currently the E3SM SCM REPLAY option CANNOT provide bit-4-bit reproducibility with an E3SM run.  It can, however, reproduce the behavior of an E3SM column, which is appropriate for most scientific applications. 
 
-***02/07/2024 IMPORTANT UPDATE*** The Replay method is currently not functional on E3SM master, nor as it been since E3SMv1.  If you wish to run Replay then you must use maint-1.2 branch.  We are currently working to make Replay functional once again on master.  This page and instructions will be updated once these updates have been pushed to E3SM master.  Thank your for your patience.  
-
-***07/10/2024 UPDATE*** The Replay method has been restored in E3SM master (As of April 25, 2024).  Documentation will be provided in due time. Contact Peter Bogenschutz (bogenschutz1@llnl.gov) should you have urgent need for documentation for this feature.
+***07/10/2024 UPDATE*** The Replay method has been restored in E3SM master (As of April 25, 2024) after quasi-popular demand.  The new documentation is provided below.  
 
 ****
 REPLAY mode is only compatible with E3SM SCM and NOT DP-SCREAM
 
-[Legacy Instructions for Running Replay (in E3SMv1)](https://github.com/E3SM-Project/scmlib/wiki/Legacy-Instructions-for-Running-Replay-(E3SMv1))
-
-These are the instructions for running on E3SM master.  Please be sure you are using master AFTER April 25, 2024 commit.  Note that these changes did not make it in time for the maint-3.0.0 tag.
+These are the instructions for running on E3SM master.  Please be sure you are using master AFTER April 25, 2024 commit.  Note that these changes did not make it in time for the maint-3.0.0 tag.  If you are interested in running replay with the v1 code please see the [Legacy Instructions for Running Replay (in E3SMv1)](https://github.com/E3SM-Project/scmlib/wiki/Legacy-Instructions-for-Running-Replay-(E3SMv1)) and you must use the maint-1.2 branch.  It is not possible to run the v2 code with replay.
 
 1. You need to generate the forcing from an E3SM simulation.  To do this, configure your E3SM simulation with the directive "-e3smreplay".  By default, this will generate forcing data at EVERY E3SM time step and for the entire globe and place that data in the *h1* history tape.  This can add up to lots of data very quickly.  Therefore, if there is a particular region of the globe you are interested in, it is strongly advised that you produce forcing for a subset of the globe with the "fincl2lonlat" namelist option.  You can find documentation on this namelist variable in the components/cam/bld/namelist_files/namelist_definition.xml file.
 
