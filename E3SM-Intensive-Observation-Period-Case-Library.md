@@ -330,3 +330,23 @@ REPLAY mode is only compatible with E3SM SCM and NOT DP-SCREAM
 
 [Legacy Instructions for Running Replay (in E3SMv1)](https://github.com/E3SM-Project/scmlib/wiki/Legacy-Instructions-for-Running-Replay-(E3SMv1))
 
+These are the instructions for running on E3SM master.  Please be sure you are using master AFTER April 25, 2024 commit.  Note that these changes did not make it in time for the maint-3.0.0 tag.
+
+1. You need to generate the forcing from an E3SM simulation.  To do this, configure your E3SM simulation with the directive "-e3smreplay".  By default, this will generate forcing data at EVERY E3SM time step and for the entire globe and place that data in the *h1* history tape.  This can add up to lots of data very quickly.  Therefore, if there is a particular region of the globe you are interested in, it is strongly advised that you produce forcing for a subset of the globe with the "fincl2lonlat" namelist option.  You can find documentation on this namelist variable in the components/cam/bld/namelist_files/namelist_definition.xml file.
+
+Tip: make sure add "append" when configuring with e3smreplay (i.e. ./xmlchange --id CAM_CONFIG_OPTS --append --val=’-e3smreplay’), else you may overwrite all E3SM default physics packages.
+
+NOTE: It is advisable to NOT add any additional data to fincl2 in your namelist and make sure you are writing at the frequency you want write at.  Set nhtfrq(2) = 1 to output every E3SM timestep (though you don't have to).  Also, it is advised to set mfilt(2) to a large number to ensure all your forcing is in one file (else, they will have to be stitched together manually post-run).
+
+2.  Post-process your output into an IOP file.  For convenience I have added a [script in the repo](https://github.com/E3SM-Project/scmlib/blob/master/E3SM_SCM_scripts/replay_postprocess_global_onecolumn.py).  Please modify the header information.  You will select the lat and lon that you want to replay and this will generate an IOP file for the column closest to that location.
+
+3. Run the E3SM SCM with your forcing file (this will be the *h1* file produced in step 1... or the file produced in step 2 if you had to rename the forcing fields).  You should be using the same E3SM code tag in which you generated the forcing file from.  Please use the E3SM SCM Replay script below and fill out all the required information in the USER DEFINED settings.  After you build the model, you should verify that your namelist settings from your global run and SCM run are as close as possible (compare the atm_in files from the two runs).  If there are significant differences, then change your namelist in your SCM REPLAY script and compile and run again.  
+
+E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_REPLAY.csh
+
+TIPS: If this is your first time running the REPLAY option it is STRONGLY advised that you test out a short simulation first.  For example, run E3SM for a day or two with your output and make sure this runs in the SCM. 
+
+ 
+
+
+
