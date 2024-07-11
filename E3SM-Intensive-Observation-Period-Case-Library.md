@@ -323,7 +323,7 @@ This six hour case represents an idealized simulaiton of the shallow-to-deep cum
 
 ***02/07/2024 IMPORTANT UPDATE*** The Replay method is currently not functional on E3SM master, nor as it been since E3SMv1.  If you wish to run Replay then you must use maint-1.2 branch.  We are currently working to make Replay functional once again on master.  This page and instructions will be updated once these updates have been pushed to E3SM master.  Thank your for your patience.  
 
-***07/10/2024 UPDATE*** The Replay method has been restored in E3SM master.  Documentation will be provided in due time. Contact Peter Bogenschutz (bogenschutz1@llnl.gov) should you have urgent need for documentation for this feature.
+***07/10/2024 UPDATE*** The Replay method has been restored in E3SM master (As of April 25, 2024).  Documentation will be provided in due time. Contact Peter Bogenschutz (bogenschutz1@llnl.gov) should you have urgent need for documentation for this feature.
 
 ****
 REPLAY mode is only compatible with E3SM SCM and NOT DP-SCREAM
