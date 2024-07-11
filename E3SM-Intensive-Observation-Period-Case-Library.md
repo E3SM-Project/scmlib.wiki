@@ -326,7 +326,9 @@ This six hour case represents an idealized simulaiton of the shallow-to-deep cum
 ****
 REPLAY mode is only compatible with E3SM SCM and NOT DP-SCREAM
 
-These are the instructions for running on E3SM master.  Please be sure you are using master AFTER April 25, 2024 commit.  Note that these changes did not make it in time for the maint-3.0.0 tag.  If you are interested in running replay with the v1 code please see the [Legacy Instructions for Running Replay (in E3SMv1)](https://github.com/E3SM-Project/scmlib/wiki/Legacy-Instructions-for-Running-Replay-(E3SMv1)) and you must use the maint-1.2 branch.  It is not possible to run the v2 code with replay.
+Below are the instructions for running on E3SM master.  **Please be sure you are using master AFTER April 25, 2024 commit**.  Note that these changes did not make it in time for the maint-3.0.0 tag.  If you are interested in running replay with the v1 code please see the [Legacy Instructions for Running Replay (in E3SMv1)](https://github.com/E3SM-Project/scmlib/wiki/Legacy-Instructions-for-Running-Replay-(E3SMv1)) and you must use the maint-1.2 branch.  It is not possible to run the v2 code with replay.
+
+Running the E3SM REPLAY option is a multiple phase process:
 
 1. You need to generate the forcing from an E3SM simulation.  To do this, configure your E3SM simulation with the directive "-e3smreplay".  By default, this will generate forcing data at EVERY E3SM time step and for the entire globe and place that data in the *h1* history tape.  This can add up to lots of data very quickly.  Therefore, if there is a particular region of the globe you are interested in, it is strongly advised that you produce forcing for a subset of the globe with the "fincl2lonlat" namelist option.  You can find documentation on this namelist variable in the components/cam/bld/namelist_files/namelist_definition.xml file.
 
