@@ -8,4 +8,4 @@ Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/
 
 Access to: [DP-SCREAM Diagnostics ](https://github.com/E3SM-Project/scmlib/wiki/DP-SCREAM-Diagnostics)
 
-**August 16, 2024 Update**: DP-SCREAM is currently only scientifically validated in the F90 code base.  However, the C++ version of DP-SCREAM (referred to as DPxx) is **now open for beta testing**!!! If you are interesting in becoming a beta user please contact Peter Bogenschutz.
+**October 22, 2024 Update**: Beta testing for the C++/Kokkos version of DP-SCREAM (commonly referred to as DPxx) has been going well and the code base has been stable for a while now (i.e. no new issues found in over a month from a large user base).  Please feel free to use DPxx if you wish.  Please send Peter Bogenschutz (bogenschutz1@llnl.gov) an email if you do so that I can add you to the DPxx beta testing mailing list in case there are any important updates to the code or scripts.  We anticipate that DPxx will become the official and validated version of DP-SCREAM in a few months.  At this time DP-SCREAMv0 (Fortran version) will no longer be supported.  Thus, the time to transition is upon us.
