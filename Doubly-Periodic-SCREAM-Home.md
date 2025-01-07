@@ -6,4 +6,4 @@ Access to: [Scripts and Instructions for running DP-SCREAM](https://github.com/E
 
 Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-Case-Library)
 
-**December 18, 2024 Update**: We are nearing the end of beta testing.  At this time we are encouraging all users to now use DPxx instead of DPv0.  There is one final under-the-hood refactor that needs to go in before I feel comfortable taking away official "beta" testing status.  Also, it is now possible to get horizontally averaged output when running DPxx.  Please see the header of the DPxx scripts for instructions on how to do this.
+**January 7, 2025 Update**: You should now be using DP-SCREAMv1 (C++), commonly referred to as DP-EAMxx or DPxx for short.  The fortran version (DP-SCREAMv0) is no longer officially supported.  You should only be using the Fortran version to finish up projects already started with this configuration.  Else, if you are a new user you should only be using the C++ version.
