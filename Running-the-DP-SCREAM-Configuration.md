@@ -2,7 +2,7 @@
 
 To obtain scripts to run the DP-SCREAM please:
 1) Clone the [E3SM-Project/scmlib](https://github.com/E3SM-Project/scmlib) repo.  
-2) Find the DP-SCREAMv0 (fortran code) scripts in the top level directory named DP_SCREAM_scripts.  Note that the scripts to run the DP-EAMxx configuration (C++ code) can be found in the DPxx_SCREAM_scripts folder.  Soon the DP-EAMxx configuration will be the only supported configuration of DP mode.
+2) Find the DP-SCREAMv1 (C++ version of the model) scripts in the top level directory named DPxx_SCREAM_scripts.
 
 Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-(IOP)-Case-Library) and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).  All cases should then run out-of-the-box on any machine E3SM can run on.
 
