@@ -152,14 +152,14 @@ We have checked that the run script and IOP files for the cases below are free o
 * E3SM SCM run script name: E3SM_SCM_scripts/CGILS/run_e3sm_scm_CGILS*.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/CGILS/run_dp_scream_CGILS*.csh
 
-## CGILS - Low Cloud Feedbacks 
+## COMBLE - Cold Air Outbreak
 
 **Overview**: The Cold-Air Outbreaks in the Marine Boundary Layer Experiment (COMBLE; [Gerts et al. 2023](https://journals.ametsoc.org/view/journals/bams/103/5/BAMS-D-21-0044.1.xml),  conducted by the DOE ARM program, showcases the mixed-phase transition from stratocumulus to cloud rolls and eventually to cellular shallow cumulus convection over the high-latitude Norwegian Sea. This study focuses on a cold-air outbreak (CAO) event observed on 13 March 2020.  Our case specification follows that of the COMBLE-MIP protocol.
 
-* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_COMBLE.csh
+* E3SM SCM run script name: E3ffSM_SCM_scripts/run_e3sm_scm_COMBLE.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_COMBLE.csh
 
-## COMBLE - Cold Air Outbreak
+## Darwin - Tropical Western Pacifiicf
 
 **Overview** This is a series of forcing files from the ARM Tropical Western Pacific (TWP) Ocean site, located in Darwin, Australia.  Note that the forcing for this site is not continuous and broken into 11 segments.  The script provided below is configured to run with the first period of forcings taken from the November 03, 2004 for a five day period.
 
