@@ -54,6 +54,8 @@ DP-SCREAM: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
 
 [ISDAC - Indirect and semi-direct aerosol campaign](#isdac---indirect-and-semi-direct-aerosol-campaign)
 
+[LBA - Transition from Shallow to Deep Convection](#lba---transition-from-shallow-to-deep-convection)
+
 [MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
 
 [MPACE - Mixed-Phase Arctic Cloud Experiment](#mpace---mixed-phase-arctic-cloud-experiment)
@@ -73,8 +75,6 @@ DP-SCREAM: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
 [ARM SGP - Southern Great Plains Site](#arm-sgp---southern-great-plains-site)
 
 [ATEX - Trade Wind Cumuli under a Strong Inversion](#atex---trade-wind-cumuli-under-a-strong-inversion)
-
-[LBA - Transition from Shallow to Deep Convection](#lba---transition-from-shallow-to-deep-convection)
 
 [SPARTICUS - Cirrus ](#sparticus---cirrus)
 
@@ -226,7 +226,14 @@ This case represents an idealized version of the 20 day traditional GATE case.  
 **Overview**: The [Midlatitude Continental Convective Clouds Experiment](https://pmm.nasa.gov/science/ground-validation/mid-latitude-continental-convective-clouds-experiment-mc3e) took place from April 22 - June 6, 2011, near Lamont, Oklahoma in the region surrounding the Department of Energy (DOE) Atmospheric Radiation Measurement (ARM) Program Southern Great Plains Central Facility ([Xie et al. 2014](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JD022011)).  A broad variety of cloud and precipitation types were sampled during the MC3E including cumulus clouds, severe thunderstorms, mesoscale convective systems and widespread regions of stratiform precipitation. 
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_MC3E.csh
-* DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_MC3E.csh 
+* DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_MC3E.csh
+
+## LBA - Transition From Shallow to Deep Convection
+
+This six hour case represents an idealized simulaiton of the shallow-to-deep cumulus convection transition.  The simulated case is based on idealization of observations made during the Large-Scale Biosphere-Atmosphere (LBA) experiment in Amazonia, Brazil during the boreal winter of 1999.  This cases follows the setup from that documented in [Khairoutdinov et al. (2006)](https://journals.ametsoc.org/view/journals/atsc/63/12/jas3810.1.xml?tab_body=fulltext-display).
+
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_LBA.csh
+* DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_LBA.csh
 
 ## MPACE - Mixed-Phase Arctic Cloud Experiment
 
@@ -302,13 +309,6 @@ Note that there are 11 other forcing files available but it is up to the user to
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_ATEX.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_ATEX.csh
-
-## LBA - Transition From Shallow to Deep Convection
-
-This six hour case represents an idealized simulaiton of the shallow-to-deep cumulus convection transition.  The simulated case is based on idealization of observations made during the Large-Scale Biosphere-Atmosphere (LBA) experiment in Amazonia, Brazil during the boreal winter of 1999.  This cases follows the setup from that documented in [Khairoutdinov et al. (2006)](https://journals.ametsoc.org/view/journals/atsc/63/12/jas3810.1.xml?tab_body=fulltext-display).
-
-* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_LBA.csh
-* DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_LBA.csh
 
 ## SPARTICUS - Cirrus 
 
