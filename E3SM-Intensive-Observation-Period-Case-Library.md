@@ -56,6 +56,8 @@ DP-SCREAM: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
 
 [LBA - Transition from Shallow to Deep Convection](#lba---transition-from-shallow-to-deep-convection)
 
+[MAGIC - Transition from Stratocumulus to Cumulus](#magic---transition-from-stratocumulus-to-cumulus)
+
 [MC3E - Mid-latitude Continental Convective Clouds Experiment](#mc3e---mid-latitude-continental-convective-clouds-experiment)
 
 [MPACE - Mixed-Phase Arctic Cloud Experiment](#mpace---mixed-phase-arctic-cloud-experiment)
@@ -234,6 +236,13 @@ This six hour case represents an idealized simulaiton of the shallow-to-deep cum
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_LBA.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_LBA.csh
+
+## MAGIC - Transition from Stratocumulus to Cumulus 
+
+**Overview**: To study the warm-phase transition from stratocumulus to cumulus in the subtropics we use forcing from the Marine ARM Global Energy and Water Cycle Experiment Cloud System Study/Working Group on Numerical Experimentation (GCSS/WGNE) Pacific Cross-Section Intercomparison (GPCI) Investigation of Clouds (MAGIC) campaign. This case simulates the first part of the 15th trip, known as Leg 15A. Leg 15A occurred from July 20 to July 25, 2012, as the ship traveled from Los Angeles to Honolulu.  This case follows that described in [McGibbon and Bretherton](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017MS000924) with modifications to the initialization time as described in [Zheng et al. 2020](https://journals.ametsoc.org/view/journals/mwre/148/8/mwrD190349.xml).
+
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_MAGIC.csh
+* DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_MAGIC.csh
 
 ## MPACE - Mixed-Phase Arctic Cloud Experiment
 
