@@ -56,6 +56,8 @@ DP-SCREAM: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
 
 [ISDAC - Indirect and semi-direct aerosol campaign](#isdac---indirect-and-semi-direct-aerosol-campaign)
 
+[LAFE - Clear Convective Boundary Layer](#lafe---clear-convective-boundary-layer)
+
 [LBA - Transition from Shallow to Deep Convection](#lba---transition-from-shallow-to-deep-convection)
 
 [MAGIC - Transition from Stratocumulus to Cumulus](#magic---transition-from-stratocumulus-to-cumulus)
@@ -238,6 +240,13 @@ This case represents an idealized version of the 20 day traditional GATE case.  
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_MC3E.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_MC3E.csh
+
+## LAFE - Clear Convective Boundary Layer
+
+This case is based off of forcing from Land-Atmosphere Feedback Experiment (LAFE) at the ARM Southern Great Plain (SGP) site in August 2017 ([Bauer et al. 2023](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022JD037212)).  For our case we select forcing from August 23, 2017, as observations indicate clear sky conditions throughout the period. Initialization occurs at 0530 local time, and the simulations run for 15 hours.
+
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_scream_LAFE.csh
+* DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_LAFE.csh
 
 ## LBA - Transition From Shallow to Deep Convection
 
