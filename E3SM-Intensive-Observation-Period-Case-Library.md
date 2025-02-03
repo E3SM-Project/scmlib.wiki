@@ -159,7 +159,7 @@ We have checked that the run script and IOP files for the cases below are free o
 * E3SM SCM run script name: E3ffSM_SCM_scripts/run_e3sm_scm_COMBLE.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dp_scream_COMBLE.csh
 
-## Darwin - Tropical Western Pacifiicf
+## Darwin - Forcing From Tropical Western Pacific
 
 **Overview** This is a series of forcing files from the ARM Tropical Western Pacific (TWP) Ocean site, located in Darwin, Australia.  Note that the forcing for this site is not continuous and broken into 11 segments.  The script provided below is configured to run with the first period of forcings taken from the November 03, 2004 for a five day period.
 
