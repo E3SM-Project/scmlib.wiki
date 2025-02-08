@@ -15,7 +15,9 @@ You should be running with one of the following three options:
 2) E3SM v1 official release code
 3) E3SM v2 official release code
 
-The scripts are only supported for these three options.  If running an older master code version (say a development code in between v1 and v2), then the scripts may not work as designed and there will be some work on your end to get them running. 
+The scripts are only supported for these three options.  If running an older master code version (say a development code in between v1 and v2), then the scripts may not work as designed and there will be some work on your end to get them running.
+
+If running with E3SMv1 or E3SMv2 you should be running with [maintenance branches](https://e3sm.org/model/running-e3sm/e3sm-quick-start/) maint-1.1 or maint-2.1, respectively.  If running with master, please use E3SM master.
 
 # Input Data
 
