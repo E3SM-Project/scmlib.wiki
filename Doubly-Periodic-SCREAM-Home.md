@@ -1,7 +1,6 @@
 Welcome to the Doubly Periodic SCREAM (DP-SCREAM) configuration!  This page should provide sufficient resources for you to run the DP-SCREAM.  Should you encounter difficulties or questions Peter Bogenschutz (LLNL) is the main contact point (bogenschutz1@llnl.gov).
 
 Reference: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
-           (Reference for DP-SCREAMv1 in preparation)
 
 Access to: [Scripts and Instructions for running DP-SCREAM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-DP-SCREAM-Configuration)
 
