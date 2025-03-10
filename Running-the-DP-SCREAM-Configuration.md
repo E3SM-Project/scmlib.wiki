@@ -8,7 +8,7 @@ Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3
 
 # Code
 
-Nov 26, 2024 Update: You should be running with the most up-to-date version of E3SM master.  The SCREAM and E3SM repos have merged and from here on out all SCREAM/EAMxx developments will happen on the E3SM repo.  SCREAM master is now frozen and obsolete.
+**Nov 26, 2024 Update**: You should be running with the most up-to-date version of E3SM master.  The SCREAM and E3SM repos have merged and from here on out all SCREAM/EAMxx developments will happen on the E3SM repo.  SCREAM master is now frozen and obsolete.
 
 # Domain Size and Resolution Settings
 
