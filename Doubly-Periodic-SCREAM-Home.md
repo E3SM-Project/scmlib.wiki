@@ -4,7 +4,7 @@ You should now be using DP-SCREAMv1 (C++), commonly referred to as DP-EAMxx or D
 
 Reference: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
 
-Access to: [Scripts and Instructions for running DP-SCREAM](https://github.com/E3SM-Project/scmlib/wiki/Running-the-DP-SCREAM-Configuration)
+Access to: [Scripts and Instructions for running DP-SCREAMv1](https://github.com/E3SM-Project/scmlib/wiki/Running-the-DP-SCREAM-Configuration)
 
 Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-Case-Library)
 
