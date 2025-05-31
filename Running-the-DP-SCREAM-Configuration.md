@@ -4,7 +4,7 @@ To obtain scripts to run the DP-SCREAM please:
 1) Clone the [E3SM-Project/scmlib](https://github.com/E3SM-Project/scmlib) repo.  
 2) Find the DP-SCREAMv1 (C++ version of the model) scripts in the top level directory named DPxx_SCREAM_scripts.
 
-Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-Case-Library) and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).  All cases should then run out-of-the-box on any machine E3SM/SCREAM can run on.
+Simply select your [desired case](https://github.com/E3SM-Project/scmlib/wiki/E3SM-Intensive-Observation-Period-Case-Library) and modify the required input in the header in the "USER DEFINED SETTINGS" (relating to the machine you are using and output paths etc.).  All cases should then run out-of-the-box on any machine SCREAM/EAMxx can run on.
 
 # Code
 
