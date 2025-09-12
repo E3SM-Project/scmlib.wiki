@@ -241,11 +241,18 @@ This case represents an idealized version of the 20 day traditional GATE case.  
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dpxx_scream_GOAMAZON.csh
 
 ## GOAMAZON - Shallow to Deep Transition - Single Pulse Case
-i
+
 **Overview** The GoAmazon Single-Pulse case is based on the [ARM GoAmazon field campaign](https://www.arm.gov/research/campaigns/amf2014goamazon) and was developed as a benchmark LES forcing case by [Tian and Zhang (2025)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL113920). It represents a locally generated deep convection event on October 15, 2014, characterized by a single round of strong afternoon precipitation occurring before 1400 local time. This case captures the transition from shallow cumulus to deep convection under a relatively cool and moist environment, with higher boundary-layer and free-tropospheric relative humidity, lower sensible heat flux, and higher surface latent heat flux compared to the GoAmazon Double-Pulse case. The forcing follows the exact specifications in [Tian and Zhang (2025)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL113920), and the case is run for twelve hours with results directly comparable to their SAM LES simulations. Unlike the earlier idealized LBA shallow-to-deep transition case [(Khairoutdinov and Randall, 2006)](https://journals.ametsoc.org/view/journals/atsc/63/12/jas3810.1.xml), the GoAmazon Single-Pulse case is grounded in observational data, making it a more realistic testbed for evaluating cumulus transitions in models.
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_GOAMAZON_singlepulse.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dpxx_scream_GOAMAZON_singlepulse.csh
+
+## GOAMAZON - Shallow to Deep Transition - Double Pulse Case
+
+**Overview** The GoAmazon Double-Pulse case was also developed from the [ARM GoAmazon field campaign](https://www.arm.gov/research/campaigns/amf2014goamazon) and is described in detail by [Tian and Zhang (2025)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL113920). It is initialized on August 26, 2015, and simulates a day with two rounds of precipitation extending into the evening. The first round features congestus clouds that contribute substantially to surface rainfall, while the second round is dominated by deep convective hot towers. This case captures the gradual transition from shallow cumulus to congestus and then to deep convection under a relatively warmer and drier environment compared to the single-pulse day, with lower boundary-layer humidity, higher sensible heat flux, and reduced latent heat flux. As with the single-pulse case, the forcing parameters follow [Tian and Zhang (2025)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL113920) exactly, and the case is run for twelve hours, enabling direct comparison to their SAM LES simulations. 
+
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_GOAMAZON_doublepulse.csh
+* DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dpxx_scream_GOAMAZON_doublepulse.csh
 
 ## ISDAC - Indirect and semi-direct aerosol campaign 
 
