@@ -144,7 +144,7 @@ We have checked that the run script and IOP files for the cases below are free o
 
 ## CASS - Composite Continental Shallow Cumulus 
 
-**Overview**: The Continental Active Surface-forced Shallow-cumulus (CASS) is a composite case for modeling studies, such as large eddy simulation (LES) and the single-column version of global climate models, developed by [Zhang et al. (2017)](https://journals.ametsoc.org/view/journals/atsc/74/10/jas-d-16-0317.1.xml). CASS represents the typical average behavior of 76 "golden days" of fair-weather shallow cumulus selected from 13 years of summertime observations at the ARM Southern Great Plains (SGP) site~\cite{Zhang2010,Zhang2013}. 
+**Overview**: The Continental Active Surface-forced Shallow-cumulus (CASS) is a composite case for modeling studies, such as large eddy simulation (LES) and the single-column version of global climate models, developed by [Zhang et al. (2017)](https://journals.ametsoc.org/view/journals/atsc/74/10/jas-d-16-0317.1.xml). CASS represents the typical average behavior of 76 "golden days" of fair-weather shallow cumulus selected from 13 years of summertime observations at the ARM Southern Great Plains (SGP) site. 
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_CASS.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dpxx_scream_CASS.csh
