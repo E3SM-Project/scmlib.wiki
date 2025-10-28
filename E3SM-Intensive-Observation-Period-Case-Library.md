@@ -80,6 +80,8 @@ DP-SCREAM: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
 
 [RICO - Trade-Wind Cumulus](#rico---trade-wind-cumulus)
 
+[TRACER TRacking Aerosol Convection interactions ExpeRiment](#tracer---tracking-aerosol-convection-interactions-experiment)
+
 [TWP-ICE Tropical Pacific Warm Pool Deep Convection](#twp-ice---tropical-pacific-warm-pool-deep-convection)
 
 **Unverified Cases:**
@@ -323,6 +325,13 @@ Radiative convective equilibrium (RCE) describes a balance between the cooling o
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_RICO.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dpxx_scream_RICO.csh
+
+## TRACER - TRacking Aerosol Convection interactions ExpeRiment 
+
+**Overview**: The TRACER field campaign focuses on how aerosol properties influence convective cloud life cycles, particularly in the context of Houston's unique urban and industrial emissions from October 2021 to September 2022 (Jensen, 2019). This case is focused on the TRACER Intensive Operational Period (IOP) which took place from June–September 2022. These 4 months were selected to capture peak convective events using the ARM Mobile Facility (AMF1), the second‐generation C‐band Scanning ARM Precipitation Radar, and ancillary instruments such as radiosondes and aerosol measurements (Jensen, 2019).  This case is documented in [Oware et al. (2025)](https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025JD044113).
+
+* E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_TRACER.csh
+* DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dpxx_scream_TRACER.csh
 
 ## TWP-ICE - Tropical Pacific Warm Pool Deep Convection 
 
