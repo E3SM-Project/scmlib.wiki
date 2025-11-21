@@ -2,7 +2,7 @@ Welcome to the Doubly Periodic SCREAM (DP-SCREAM) configuration!  This page shou
 
 You should now be using DP-SCREAMv1 (C++), commonly referred to as DP-EAMxx or DPxx for short.  The fortran version (DP-SCREAMv0) is no longer supported and should not be used.
 
-Reference: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
+Reference: [Bogenschutz et al. 2025](https://doi.org/10.1029/2025MS005127)
 
 Access to: [Scripts and Instructions for running DP-SCREAMv1](https://github.com/E3SM-Project/scmlib/wiki/Running-the-DP-SCREAM-Configuration)
 
