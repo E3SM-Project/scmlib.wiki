@@ -10,5 +10,5 @@ Access to: [The DP-SCREAM Case Library ](https://github.com/E3SM-Project/scmlib/
 
 Access to: [The DP-SCREAM Diagnostics Package Documentation](https://github.com/E3SM-Project/scmlib/blob/master/Diagnostics_Package/README.md)
 
-Access to: [Support Scripts](https://github.com/E3SM-Project/scmlib/tree/master/support_scripts)(i.e. re-gridding output and running with interactive land model)
+Access to: [Support Scripts](https://github.com/E3SM-Project/scmlib/tree/master/support_scripts)(i.e. re-gridding output, running with interactive land model, etc.)
 
