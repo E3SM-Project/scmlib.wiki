@@ -50,6 +50,8 @@ DP-SCREAM: [Bogenschutz et al. 2023](http://doi.org/10.1029/2022MS003466)
 
 [DYNAMO Revelle - Dynamics of the Madden Julian Oscillation](#dynamo-revelle---dynamics-of-the-madden-julian-oscillation)
 
+[EPCAPE - Marine Coastal Stratocumulus](#epcape---eastern-pacific-cloud-aerosol-precipitation-experiment)
+
 [GATE - Tropical Atlantic Deep Convection](#gate---tropical-atlantic-deep-convection)
 
 [GATEIDEAL - Tropical Atlantic Deep Convection](#gateideal---tropical-atlantic-deep-convection)
@@ -220,6 +222,15 @@ Should the user want to run a different period it is up to the user to enter the
 
 * E3SM SCM run script name: E3SM_SCM_scripts/run_e3sm_scm_DYNAMO_revelle.csh
 * DP-SCREAM run script name: DPxx_SCREAM_scripts/run_dpxx_scream_DYNAMO_revelle.csh
+
+## EPCAPE - Eastern Pacific Cloud Aerosol Precipitation Experiment
+
+The Atmospheric Radiation Measurement User Facility [Eastern Pacific Cloud Aerosol Precipitation Experiment (EPCAPE)](https://armgov.svcs.arm.gov/research/campaigns/amf2023epcape) was a year-long field campaign conducted in La Jolla, California from 2023–2024 that focused on understanding how aerosols, marine stratocumulus clouds, and precipitation interact along the coastal northeastern Pacific.  Using extensive ground-based, airborne, and remote-sensing observations near Scripps Pier and Mount Soledad, EPCAPE provided a comprehensive observational dataset for evaluating and improving the representation of coastal marine clouds and aerosol–cloud interactions.  Our library includes three cases, each exceeding two and a half days in duration, that focus on periods of well-developed marine stratocumulus and their diurnal cycle as observed at Scripps Pier.
+
+* E3SM SCM run scripts location: E3SM_SCM_scripts/EPCAPE/run_e3sm_EPCAPE_YYYY_MM_DD.csh
+* DP-SCREAM run scripts location: DPxx_SCREAM_scripts/EPCAPE/run_dpxx_scream_EPCAPE_YYYY_MM_DD.csh
+
+Where YYYY_MM_DD will be either: 2023-04-26, 2023-07-02, or 2023-05-15.
 
 ## GATE - Tropical Atlantic Deep Convection
 
